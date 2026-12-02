@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Fournil Doré – Boulangerie artisanale (exemple fictif · AL Vitrine)</title>
+  <meta name="description" content="Exemple de site vitrine réalisé par AL Vitrine pour une boulangerie fictive.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="../logo/al-vitrine-icone.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Lato:wght@400;700&display=swap">
+  <script>if (/capture/.test(location.search)) document.documentElement.className = "capture";</script>
+  <style>
+    :root { --cream:#FBF3E4; --paper:#FFFBF4; --brown:#4E3118; --brown-2:#7A5232; --gold:#C8902E; --gold-d:#9A6A1C; --crust:#E8C48A; }
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;font-family:Lato,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--brown);background:var(--paper)}
+    h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .4em}
+    a{color:inherit}
+    img,svg{display:block;max-width:100%}
+    :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+    .al-demo-bar{background:#1D3557;color:#fff;font:600 14px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}
+    .al-demo-bar a{color:#FFD9CB;font-weight:700}
+    .capture .al-demo-bar{display:none}
+
+    header{background:var(--paper);border-bottom:1px solid #EEDFC6}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+    .logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:800;font-size:22px;text-decoration:none}
+    .logo svg{width:34px;height:34px}
+    .nav ul{display:none;list-style:none;margin:0;padding:0;gap:28px;font-weight:700}
+    .nav ul a{text-decoration:none}
+    .call{display:inline-flex;align-items:center;gap:8px;background:var(--brown);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;font-size:15px}
+
+    .hero{background:radial-gradient(circle at 80% 30%,#F6DDB0 0,transparent 55%),var(--cream);padding:48px 0 56px;overflow:hidden}
+    .hero .wrap{display:grid;gap:36px;align-items:center}
+    .kicker{display:inline-block;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--gold-d);margin-bottom:14px}
+    .hero h1{font-size:clamp(40px,9vw,72px);font-weight:800;letter-spacing:-.02em}
+    .hero h1 em{font-style:italic;color:var(--gold-d);font-weight:600}
+    .hero p{font-size:19px;max-width:30em;color:var(--brown-2)}
+    .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none}
+    .btn-1{background:var(--gold-d);color:#fff}
+    .btn-2{border:2px solid var(--brown);}
+    .open{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:700;font-size:15px}
+    .open::before{content:"";width:10px;height:10px;border-radius:50%;background:#4E9A55;box-shadow:0 0 0 4px #4E9A5533}
+    .bread{position:relative;max-width:440px;margin:0 auto;width:100%}
+    .bread .plate{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff 0,#F3E5CC 70%);box-shadow:0 30px 60px -30px #4E311888;display:grid;place-items:center}
+    .bread .sticker{position:absolute;right:0;top:8%;background:var(--brown);color:#FBE4BC;font-family:Fraunces,serif;font-weight:800;text-align:center;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;font-size:15px;line-height:1.15;transform:rotate(12deg);padding:12px}
+
+    section{padding:64px 0}
+    .title{text-align:center;margin-bottom:36px}
+    .title h2{font-size:clamp(30px,6vw,44px)}
+    .title p{color:var(--brown-2);margin:0}
+    .grid{display:grid;gap:18px}
+    .card{background:#fff;border-radius:22px;padding:26px;box-shadow:0 10px 30px -18px #4E311866;border:1px solid #F1E4CC}
+    .card .ico{width:56px;height:56px;border-radius:16px;background:var(--cream);display:grid;place-items:center;margin-bottom:14px}
+    .card h3{font-size:22px}
+    .card p{margin:0 0 10px;color:var(--brown-2)}
+    .price{font-weight:700;color:var(--gold-d)}
+
+    .infos{background:var(--brown);color:#FBEBD0}
+    .infos h2,.infos h3{color:#fff}
+    .infos .wrap{display:grid;gap:36px}
+    table{width:100%;border-collapse:collapse;font-size:17px}
+    td{padding:10px 0;border-bottom:1px solid #ffffff22}
+    td:last-child{text-align:right;font-weight:700}
+    .closed{color:#E9B97A}
+    .map{margin:0}
+    .map svg{width:100%;height:auto;border-radius:22px;box-shadow:0 20px 40px -24px #0008}
+    .map figcaption{margin-top:12px;font-size:16px;color:#FBEBD0}
+    .quote{font-family:Fraunces,serif;font-size:19px;font-weight:600}
+    .stars{color:var(--gold);letter-spacing:3px;margin-bottom:8px}
+    footer{background:#3B2412;color:#E8D3B0;text-align:center;padding:30px 20px;font-size:15px}
+
+    @media (min-width:860px){
+      .nav ul{display:flex}
+      .hero{padding:80px 0 90px}
+      .hero .wrap{grid-template-columns:1.1fr .9fr}
+      .grid-4{grid-template-columns:repeat(4,1fr)}
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+      .infos .wrap{grid-template-columns:1fr 1fr;gap:60px}
+      section{padding:90px 0}
+    }
+  </style>
+</head>
+<body>
+  <div class="al-demo-bar">Exemple fictif réalisé par AL Vitrine · <a href="../index.html#realisations">← Retour au site AL Vitrine</a></div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#C8902E"/><path d="M20 30V11M20 15c-3-1-5-3-5-6 3 0 5 2 5 6zm0 0c3-1 5-3 5-6-3 0-5 2-5 6zm0 6c-3-1-5-3-5-6 3 0 5 2 5 6zm0 0c3-1 5-3 5-6-3 0-5 2-5 6z" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        Le Fournil Doré
+      </a>
+      <ul><li><a href="#produits">Nos produits</a></li><li><a href="#infos">Horaires</a></li><li><a href="#avis">Avis</a></li></ul>
+      <a class="call" href="tel:+33100000000">Appeler</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="kicker">Boulangerie · Pâtisserie artisanale</span>
+          <h1>Le bon pain,<br><em>cuit chaque matin</em></h1>
+          <p>Pains au levain, viennoiseries pur beurre et gâteaux de saison, préparés sur place avec des farines de la région.</p>
+          <div class="btns"><a class="btn btn-1" href="#produits">Découvrir nos produits</a><a class="btn btn-2" href="#infos">Horaires &amp; accès</a></div>
+          <p class="open">Ouvert aujourd'hui de 6 h 30 à 19 h 30</p>
+        </div>
+        <div class="bread" aria-hidden="true">
+          <div class="plate">
+            <svg viewBox="0 0 300 220" width="78%">
+              <ellipse cx="150" cy="190" rx="120" ry="14" fill="#4E311822"/>
+              <path d="M30 140c0-60 55-105 120-105s120 45 120 105c0 22-16 40-40 40H70c-24 0-40-18-40-40z" fill="#D9A25A"/>
+              <path d="M30 140c0-60 55-105 120-105s120 45 120 105c0 10-3 18-8 25-10-55-55-95-112-95S48 110 38 165c-5-7-8-15-8-25z" fill="#E8B976"/>
+              <path d="M85 85c18 8 30 22 34 40M135 70c18 10 28 26 30 46M185 78c16 12 24 28 24 46" stroke="#B37833" stroke-width="9" stroke-linecap="round" fill="none"/>
+              <path d="M85 85c18 8 30 22 34 40M135 70c18 10 28 26 30 46M185 78c16 12 24 28 24 46" stroke="#F6DCA8" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="sticker">Fait maison depuis 1998</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produits">
+      <div class="wrap">
+        <div class="title"><h2>Nos spécialités</h2><p>Tout est pétri, façonné et cuit dans notre fournil.</p></div>
+        <div class="grid grid-4">
+          <article class="card"><div class="ico" aria-hidden="true"><svg width="30" viewBox="0 0 24 24" fill="none" stroke="#9A6A1C" stroke-width="2" stroke-linecap="round"><path d="M4 18L18 4M7 15l2 2M10 12l2 2M13 9l2 2"/></svg></div><h3>Baguette tradition</h3><p>Croûte dorée, mie alvéolée, fermentation lente.</p><span class="price">1,30 €</span></article>
+          <article class="card"><div class="ico" aria-hidden="true"><svg width="30" viewBox="0 0 24 24" fill="none" stroke="#9A6A1C" stroke-width="2" stroke-linecap="round"><path d="M3 15c3-7 15-7 18 0M7 15l2-5M12 15V9M17 15l-2-5"/></svg></div><h3>Croissant pur beurre</h3><p>Feuilletage maison, beurre AOP.</p><span class="price">1,20 €</span></article>
+          <article class="card"><div class="ico" aria-hidden="true"><svg width="30" viewBox="0 0 24 24" fill="none" stroke="#9A6A1C" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M8 11l4 4 4-4"/></svg></div><h3>Pain de campagne</h3><p>Au levain naturel, se garde plusieurs jours.</p><span class="price">4,20 €</span></article>
+          <article class="card"><div class="ico" aria-hidden="true"><svg width="30" viewBox="0 0 24 24" fill="none" stroke="#9A6A1C" stroke-width="2" stroke-linecap="round"><path d="M3 12h18l-2 7H5zM8 12c0-3 2-5 4-5s4 2 4 5"/></svg></div><h3>Tarte de saison</h3><p>Fruits frais du marché, pâte sablée.</p><span class="price">dès 3,50 €</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="infos" id="infos">
+      <div class="wrap">
+        <div>
+          <h2>Horaires</h2>
+          <table>
+            <tr><td>Lundi</td><td class="closed">Fermé</td></tr>
+            <tr><td>Mardi – Vendredi</td><td>6 h 30 – 19 h 30</td></tr>
+            <tr><td>Samedi</td><td>7 h – 19 h 30</td></tr>
+            <tr><td>Dimanche</td><td>7 h – 13 h</td></tr>
+          </table>
+          <p style="margin-top:22px">12 place de l'Église, 00000 Votreville<br><a href="tel:+33100000000" style="font-weight:700">01 00 00 00 00</a></p>
+        </div>
+        <figure class="map">
+          <svg viewBox="0 0 480 320" role="img" aria-label="Plan d'accès : Le Fournil Doré se trouve au 12 place de l'Église, à l'angle de la rue des Lilas et de la Grande Rue, avec un parking juste à côté.">
+            <rect width="480" height="320" fill="#F3E3C6"/>
+            <!-- pâtés de maisons -->
+            <g fill="#E6CFA6">
+              <rect x="12" y="12" width="150" height="104" rx="8"/><rect x="214" y="12" width="110" height="104" rx="8"/><rect x="376" y="12" width="92" height="104" rx="8"/>
+              <rect x="12" y="168" width="150" height="140" rx="8"/><rect x="376" y="168" width="92" height="140" rx="8"/>
+            </g>
+            <!-- la place, avec son église -->
+            <rect x="214" y="168" width="110" height="140" rx="8" fill="#CBD9AE"/>
+            <path d="M262 214h14v-10h-14zM269 196v8M265 200h8M256 236v-22h26v22z" fill="none" stroke="#6E7E4F" stroke-width="3" stroke-linejoin="round"/>
+            <text x="269" y="262" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#4F5C34">Place</text>
+            <text x="269" y="278" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#4F5C34">de l'Église</text>
+            <!-- rues -->
+            <g fill="#FFFBF4">
+              <rect x="0" y="122" width="480" height="40"/>
+              <rect x="168" y="0" width="40" height="320"/>
+              <rect x="330" y="0" width="40" height="320"/>
+            </g>
+            <g font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#7A5232">
+              <text x="70" y="147">Rue des Lilas</text>
+              <text x="0" y="0" transform="translate(193 300) rotate(-90)">Grande Rue</text>
+              <text x="0" y="0" transform="translate(355 300) rotate(-90)">Rue du Moulin</text>
+            </g>
+            <!-- parking -->
+            <rect x="400" y="190" width="30" height="30" rx="6" fill="#4E3118"/>
+            <text x="415" y="211" text-anchor="middle" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#FFFBF4">P</text>
+            <!-- la boulangerie : épingle + étiquette -->
+            <circle cx="214" cy="168" r="18" fill="#C8902E" opacity=".25"/>
+            <path d="M214 172c-11-14-16-21-16-29a16 16 0 0 1 32 0c0 8-5 15-16 29z" fill="#9A6A1C" stroke="#FFFBF4" stroke-width="2.5"/>
+            <circle cx="214" cy="143" r="6" fill="#FFFBF4"/>
+            <rect x="228" y="70" width="140" height="34" rx="10" fill="#4E3118"/>
+            <path d="M232 100l-12 18 22-14z" fill="#4E3118"/>
+            <text x="298" y="92" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="15" font-weight="800" fill="#FBE4BC">Le Fournil Doré</text>
+          </svg>
+          <figcaption>12 place de l'Église, à l'angle de la Grande Rue. Parking gratuit à 50&nbsp;m.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="avis">
+      <div class="wrap">
+        <div class="title"><h2>Ils en parlent</h2></div>
+        <div class="grid grid-3">
+          <blockquote class="card" style="margin:0"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p class="quote">« La meilleure baguette du quartier, et toujours un sourire. »</p><p>— Claire, cliente fidèle</p></blockquote>
+          <blockquote class="card" style="margin:0"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p class="quote">« Les croissants du dimanche sont devenus une tradition. »</p><p>— Marc</p></blockquote>
+          <blockquote class="card" style="margin:0"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p class="quote">« Gâteau d'anniversaire superbe, commandé par téléphone. »</p><p>— Sophie</p></blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Le Fournil Doré · 12 place de l'Église, Votreville · Commerce fictif — site d'exemple AL Vitrine</footer>
+</body>
+</html>

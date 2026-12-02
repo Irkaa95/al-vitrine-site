@@ -1,0 +1,8 @@
+# Rapports de test et d'audit (ne font pas partie du site)
+dogfood-output/
+.hallmark/
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store

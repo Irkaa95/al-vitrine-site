@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site vitrine pour commerces de proximité | AL Vitrine</title>
+  <meta name="description" content="Boulangerie, coiffeur, restaurant, artisan : je crée le site de votre commerce, clé en main, en une semaine environ. Visible sur Google, sans jargon.">
+  <link rel="canonical" href="https://alvitrine.fr/">
+  <meta name="theme-color" content="#1D3557">
+
+  <!-- Icônes -->
+  <link rel="icon" href="logo/al-vitrine-icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Partage sur les réseaux sociaux (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="AL Vitrine">
+  <meta property="og:title" content="AL Vitrine – Votre commerce mérite une belle vitrine… en ligne aussi">
+  <meta property="og:description" content="Un site simple et soigné pour être trouvé sur Google et rassurer vos clients. Clé en main, en une semaine environ.">
+  <meta property="og:url" content="https://alvitrine.fr/">
+  <meta property="og:image" content="https://alvitrine.fr/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo AL Vitrine – sites vitrines pour commerces de proximité">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Police Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+
+  <link rel="preload" as="image" href="assets/img/demos/boulangerie-desktop.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- Données structurées pour Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://alvitrine.fr/#entreprise",
+        "name": "AL Vitrine",
+        "description": "Création de sites vitrines clé en main pour les commerces de proximité : boulangeries, coiffeurs, restaurants, artisans, instituts.",
+        "url": "https://alvitrine.fr/",
+        "logo": "https://alvitrine.fr/logo/al-vitrine-icone.svg",
+        "image": "https://alvitrine.fr/assets/img/og-image.png",
+        "email": "contact@alvitrine.fr",
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "address": { "@type": "PostalAddress", "addressCountry": "FR" },
+        "areaServed": { "@type": "Country", "name": "France" },
+        "knowsLanguage": "fr",
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Site vitrine – formule Essentiel" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Site vitrine – formule Vitrine" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Site vitrine – formule Vitrine+" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hébergement et maintenance de site" } }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://alvitrine.fr/#site",
+        "url": "https://alvitrine.fr/",
+        "name": "AL Vitrine",
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": "https://alvitrine.fr/#entreprise" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Pictogrammes réutilisés dans la page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l3 3M14 9l2 2"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-2 0-.6-.2-1-.5-1.4-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2a4 4 0 0 0 4-4c0-4.1-4-7.3-9-7.3z"/><circle cx="7.5" cy="11" r="1.1" fill="currentColor"/><circle cx="11" cy="7" r="1.1" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.8-3.4 7.9-8 9-4.6-1.1-8-4.2-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.8 7.2l8.2 6 8.2-6"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0 5.3 5.3L21 13l-8 8-3-3 1.2-1.2-6.5-6.5L3 11.5 2.5 6 6 2.5l5.5.5-1.2 1.2 6.5 6.5"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="#top" aria-label="AL Vitrine, retour en haut de la page">
+      <!-- Logo horizontal (logo/al-vitrine-horizontal.svg), intégré dans la page pour profiter de la police Nunito -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" width="450" height="120" aria-hidden="true" focusable="false">
+        <path fill="#D95D39" d="M27 14 H40.5 Q43 14 42.6 16.5 L39.5 33 A13.75 11.5 0 0 1 12 33 L18.8 17.8 Q20.5 14 27 14 Z M51.5 14 H68.5 Q71 14 71.4 16.5 L73.75 33 A13.75 11.5 0 0 1 46.25 33 L48.6 16.5 Q49 14 51.5 14 Z M79.5 14 H93 Q99.5 14 101.2 17.8 L108 33 A13.75 11.5 0 0 1 80.5 33 L77.4 16.5 Q77 14 79.5 14 Z"/>
+        <path fill="#1D3557" d="M18 54.5 A5.5 5.5 0 0 1 29 54.5 V88 A6 6 0 0 0 35 94 H59.5 A5.5 5.5 0 0 1 59.5 105 H35 A17 17 0 0 1 18 88 Z M91 54.5 A5.5 5.5 0 0 1 102 54.5 V60.5 A5.5 5.5 0 0 1 91 60.5 Z"/>
+        <path fill="#D95D39" d="M66.71 63.72 L91.97 71.35 A1.95 1.95 0 0 1 91.92 75.1 L86.91 76.46 A1.8 1.8 0 0 0 86.11 79.47 L93.46 86.82 A3 3 0 0 1 93.46 91.06 L90.06 94.46 A3 3 0 0 1 85.82 94.46 L78.47 87.11 A1.8 1.8 0 0 0 75.46 87.91 L74.1 92.92 A1.95 1.95 0 0 1 70.35 92.97 L62.72 67.71 A3.2 3.2 0 0 1 66.71 63.72 Z"/>
+        <text x="126" y="79" font-family="'Nunito', 'Lato', 'Avenir Next Rounded', 'Segoe UI', system-ui, sans-serif" font-size="56" letter-spacing="-0.5"><tspan font-weight="800" fill="#D95D39">AL</tspan><tspan dx="11" font-weight="700" fill="#1D3557">Vitrine</tspan></text>
+      </svg>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__label">Menu</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#offre">Ce que je propose</a></li>
+        <li><a href="#realisations">Exemples</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+      <a class="btn btn--primary" href="#contact">Demander mon site</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ===================== 1. HERO ===================== -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-title" class="reveal" style="--delay:.05s">
+          Votre commerce mérite une belle vitrine… en ligne aussi
+        </h1>
+        <p class="hero__lead reveal" style="--delay:.1s">
+          Des sites vitrines pour commerces de proximité, faciles à trouver sur Google. Je m’occupe de tout.
+        </p>
+        <div class="hero__actions reveal" style="--delay:.15s">
+          <a class="btn btn--primary" href="#contact">Demander mon site <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#realisations">Voir des exemples</a>
+        </div>
+        <ul class="hero__trust reveal" style="--delay:.2s">
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>En ligne en une semaine environ</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Devis gratuit, sans engagement</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Un seul interlocuteur</li>
+        </ul>
+      </div>
+
+      <div class="hero__visual reveal" style="--delay:.15s">
+        <div class="devices">
+          <div class="laptop">
+            <div class="laptop__screen">
+              <img src="assets/img/demos/boulangerie-desktop.webp" width="1280" height="800" fetchpriority="high"
+                   alt="Exemple de site réalisé : page d’accueil de la boulangerie fictive Le Fournil Doré sur un ordinateur">
+            </div>
+            <div class="laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="phone">
+            <img src="assets/img/demos/boulangerie-mobile.webp" width="390" height="844"
+                 alt="Le même site de boulangerie affiché sur un téléphone">
+          </div>
+        </div>
+        <p class="hero__badge">
+          <span class="hero__badge-icon" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>
+          <span><strong>Visible sur Google Maps</strong><span>avec vos horaires et votre adresse</span></span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. LE PROBLÈME ===================== -->
+  <section class="section section--cream" id="probleme" aria-labelledby="probleme-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="probleme-title">Sans site, des clients passent devant… sans vous voir</h2>
+        <p>Aujourd’hui, avant de se déplacer, on regarde sur son téléphone. Si votre commerce n’y apparaît pas, c’est souvent celui d’à côté qui est choisi.</p>
+      </div>
+      <ul class="problems">
+        <li class="problem reveal">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
+          <div>
+            <h3>Introuvable sur Google</h3>
+            <p>Quand quelqu’un cherche «&nbsp;boulangerie près de chez moi&nbsp;», il voit vos voisins… mais pas vous.</p>
+          </div>
+        </li>
+        <li class="problem reveal" style="--delay:.1s">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-clock"/></svg></span>
+          <div>
+            <h3>Des questions sans réponse</h3>
+            <p>Horaires, prix, adresse, jours de fermeture&nbsp;: sans site, vos clients doivent appeler… ou renoncent.</p>
+          </div>
+        </li>
+        <li class="problem reveal" style="--delay:.2s">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+          <div>
+            <h3>Moins de confiance</h3>
+            <p>Les nouveaux habitants et les gens de passage se fient à ce qu’ils voient en ligne. Pas de site, moins d’envie de venir.</p>
+          </div>
+        </li>
+      </ul>
+      <p class="problems__note reveal">La bonne nouvelle&nbsp;? <span>Cela se règle simplement.</span></p>
+    </div>
+  </section>
+
+  <!-- ===================== 3. CE QUE JE PROPOSE ===================== -->
+  <section class="section" id="offre" aria-labelledby="offre-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="offre-title">Un site clé en main, pensé pour votre commerce</h2>
+        <p>Vous tenez votre boutique, je m’occupe de votre vitrine en ligne. De A à Z, et en restant à vos côtés après.</p>
+      </div>
+      <ul class="features">
+        <li class="feature reveal">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-key"/></svg></span>
+          <h3>Clé en main</h3>
+          <p>Mise en page, textes, photos, mise en ligne&nbsp;: je m’occupe de tout. Vous me parlez de votre commerce, je fais le reste.</p>
+        </li>
+        <li class="feature reveal" style="--delay:.08s">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-palette"/></svg></span>
+          <h3>Un design à votre image</h3>
+          <p>Pas de modèle tout fait&nbsp;: un site unique, avec vos couleurs, vos photos et l’ambiance de votre boutique.</p>
+        </li>
+        <li class="feature reveal" style="--delay:.16s">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-phone"/></svg></span>
+          <h3>Parfait sur téléphone</h3>
+          <p>La plupart de vos clients vous chercheront sur leur téléphone. Votre site s’y lit facilement, avec un bouton pour vous appeler.</p>
+        </li>
+        <li class="feature reveal">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>
+          <h3>Visible sur Google</h3>
+          <p>Je crée ou j’améliore votre fiche Google Business&nbsp;: vous apparaissez sur Google Maps, avec vos horaires, vos photos et vos avis.</p>
+        </li>
+        <li class="feature reveal" style="--delay:.08s">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-shield"/></svg></span>
+          <h3>Hébergement et mises à jour</h3>
+          <p>Votre site reste en ligne, sécurisé et à jour. Nouveaux horaires, fermeture pour congés&nbsp;? Un simple message suffit.</p>
+        </li>
+        <li class="feature reveal" style="--delay:.16s">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-user"/></svg></span>
+          <h3>Une vraie personne</h3>
+          <p>Pas de plateforme anonyme ni de standard&nbsp;: vous parlez toujours à la même personne, qui connaît votre commerce.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== 4. RÉALISATIONS / DÉMOS ===================== -->
+  <section class="section section--cream" id="realisations" aria-labelledby="realisations-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="realisations-title">Des exemples pour vous projeter</h2>
+        <p>Chaque commerce a sa personnalité, chaque site aussi. Cliquez sur un exemple pour le visiter comme le ferait un client.</p>
+      </div>
+
+      <ul class="demos">
+        <li class="reveal">
+          <article class="demo-card">
+            <div class="demo-card__stage demo-card__stage--ble">
+              <div class="devices">
+                <div class="laptop">
+                  <div class="laptop__screen"><img src="assets/img/demos/boulangerie-desktop.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Site de la boulangerie Le Fournil Doré sur ordinateur"></div>
+                  <div class="laptop__base" aria-hidden="true"></div>
+                </div>
+                <div class="phone"><img src="assets/img/demos/boulangerie-mobile.webp" width="390" height="844" loading="lazy" decoding="async" alt="Site de la boulangerie Le Fournil Doré sur téléphone"></div>
+              </div>
+            </div>
+            <div class="demo-card__body">
+              <span class="demo-card__tag">Boulangerie, pâtisserie</span>
+              <h3>Le Fournil Doré</h3>
+              <p>Une ambiance chaleureuse et gourmande&nbsp;: tons blé et caramel, produits du jour, horaires bien visibles.</p>
+              <a class="demo-card__link" href="demos/boulangerie.html">Visiter l’exemple <span class="sr-only">Le Fournil Doré</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </li>
+        <li class="reveal" style="--delay:.1s">
+          <article class="demo-card">
+            <div class="demo-card__stage demo-card__stage--rose">
+              <div class="devices">
+                <div class="laptop">
+                  <div class="laptop__screen"><img src="assets/img/demos/coiffeur-desktop.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Site du salon de coiffure Coupe &amp; Style sur ordinateur"></div>
+                  <div class="laptop__base" aria-hidden="true"></div>
+                </div>
+                <div class="phone"><img src="assets/img/demos/coiffeur-mobile.webp" width="390" height="844" loading="lazy" decoding="async" alt="Site du salon Coupe &amp; Style sur téléphone"></div>
+              </div>
+            </div>
+            <div class="demo-card__body">
+              <span class="demo-card__tag">Salon de coiffure</span>
+              <h3>Coupe &amp; Style</h3>
+              <p>Élégant et épuré&nbsp;: noir, blanc et rose poudré, grille de prix claire et prise de rendez-vous en un clic.</p>
+              <a class="demo-card__link" href="demos/coiffeur.html">Visiter l’exemple <span class="sr-only">Coupe &amp; Style</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="demo-card">
+            <div class="demo-card__stage demo-card__stage--sauge">
+              <div class="devices">
+                <div class="laptop">
+                  <div class="laptop__screen"><img src="assets/img/demos/bistrot-desktop.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Site du restaurant Bistrot du Marché sur ordinateur"></div>
+                  <div class="laptop__base" aria-hidden="true"></div>
+                </div>
+                <div class="phone"><img src="assets/img/demos/bistrot-mobile.webp" width="390" height="844" loading="lazy" decoding="async" alt="Site du Bistrot du Marché sur téléphone"></div>
+              </div>
+            </div>
+            <div class="demo-card__body">
+              <span class="demo-card__tag">Restaurant</span>
+              <h3>Bistrot du Marché</h3>
+              <p>L’esprit ardoise et nappe à carreaux&nbsp;: menu du jour, réservation par téléphone et terrasse mise en valeur.</p>
+              <a class="demo-card__link" href="demos/bistrot.html">Visiter l’exemple <span class="sr-only">Bistrot du Marché</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </li>
+        <li class="reveal" style="--delay:.1s">
+          <article class="demo-card">
+            <div class="demo-card__stage demo-card__stage--chene">
+              <div class="devices">
+                <div class="laptop">
+                  <div class="laptop__screen"><img src="assets/img/demos/artisan-desktop.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Site de l’atelier de menuiserie Copeaux &amp; Cie sur ordinateur"></div>
+                  <div class="laptop__base" aria-hidden="true"></div>
+                </div>
+                <div class="phone"><img src="assets/img/demos/artisan-mobile.webp" width="390" height="844" loading="lazy" decoding="async" alt="Site de l’atelier Copeaux &amp; Cie sur téléphone"></div>
+              </div>
+            </div>
+            <div class="demo-card__body">
+              <span class="demo-card__tag">Artisan menuisier</span>
+              <h3>Atelier Copeaux &amp; Cie</h3>
+              <p>Solide et authentique&nbsp;: savoir-faire, réalisations, zone d’intervention et demande de devis simplifiée.</p>
+              <a class="demo-card__link" href="demos/artisan.html">Visiter l’exemple <span class="sr-only">Atelier Copeaux &amp; Cie</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <p class="demos__note">Ces commerces sont imaginaires&nbsp;: ils ont été créés pour vous montrer différents styles possibles.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 5. COMMENT ÇA MARCHE ===================== -->
+  <section class="section section--navy" id="etapes" aria-labelledby="etapes-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="etapes-title">4 étapes simples, environ une semaine</h2>
+        <p>Je vous accompagne à chaque étape. Rien ne se fait sans votre accord.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3>On échange</h3>
+          <p>Par téléphone ou par e-mail&nbsp;: vous me parlez de votre commerce, de vos clients et de vos envies.</p>
+          <span class="step__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Jour 1</span>
+        </li>
+        <li class="step reveal" style="--delay:.08s">
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3>Je vous propose 2 maquettes</h3>
+          <p>Deux pistes visuelles différentes, pour choisir celle qui vous ressemble le plus.</p>
+          <span class="step__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Jours 2 à 4</span>
+        </li>
+        <li class="step reveal" style="--delay:.16s">
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3>On ajuste ensemble</h3>
+          <p>Textes, photos, couleurs&nbsp;: on peaufine jusqu’à ce que le site vous plaise vraiment.</p>
+          <span class="step__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Jours 4 à 6</span>
+        </li>
+        <li class="step reveal" style="--delay:.24s">
+          <span class="step__num" aria-hidden="true">4</span>
+          <h3>Mise en ligne</h3>
+          <p>Votre site est en ligne et visible sur Google. Je vous montre comment tout fonctionne.</p>
+          <span class="step__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Jour 7</span>
+        </li>
+      </ol>
+      <div class="steps__total reveal">
+        <p><small>Le délai dépend surtout du temps nécessaire pour réunir vos photos et vos informations.</small></p>
+        <a class="btn btn--light" href="#contact">Commencer par un échange <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. TARIFS ===================== -->
+  <!-- Les prix se modifient dans assets/js/config.js (les nombres ci-dessous sont remplacés automatiquement). -->
+  <section class="section section--cream" id="tarifs" aria-labelledby="tarifs-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="tarifs-title">Des tarifs clairs, sans surprise</h2>
+        <p>Un prix fixé ensemble avant de commencer, selon vos besoins. Pas de frais cachés.</p>
+      </div>
+
+      <ul class="pricing">
+        <li class="plan reveal">
+          <h3>Essentiel</h3>
+          <p class="plan__desc">Une page claire et efficace, idéale pour démarrer.</p>
+          <p class="plan__price"><span class="plan__from">à partir de</span><span class="plan__amount"><span data-prix="essentiel">390</span>&nbsp;<small>€</small></span></p>
+          <ul>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Un site d’une page&nbsp;: présentation, horaires, contact</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Parfait sur téléphone</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Plan d’accès et bouton «&nbsp;Appeler&nbsp;»</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Mise en ligne incluse</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#contact">Choisir Essentiel</a>
+        </li>
+
+        <li class="plan plan--featured reveal" style="--delay:.08s">
+          <span class="plan__ribbon">Recommandé</span>
+          <h3>Vitrine</h3>
+          <p class="plan__desc">Le site complet pour présenter votre commerce en détail.</p>
+          <p class="plan__price"><span class="plan__from">à partir de</span><span class="plan__amount"><span data-prix="vitrine">690</span>&nbsp;<small>€</small></span></p>
+          <ul>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Jusqu’à 5 rubriques (carte, prestations, photos…)</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>2 maquettes au choix</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Fiche Google Business créée ou améliorée</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Formulaire de contact</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>1 mois de petites retouches offert</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="#contact">Choisir Vitrine</a>
+        </li>
+
+        <li class="plan reveal" style="--delay:.16s">
+          <h3>Vitrine+</h3>
+          <p class="plan__desc">Pour aller plus loin et vous faire gagner du temps.</p>
+          <p class="plan__price"><span class="plan__from">à partir de</span><span class="plan__amount"><span data-prix="vitrinePlus">990</span>&nbsp;<small>€</small></span></p>
+          <ul>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Tout ce que contient Vitrine</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Jusqu’à 10 rubriques</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Rédaction complète de vos textes</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Lien de réservation ou de prise de rendez-vous</li>
+            <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>3 mois d’accompagnement</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#contact">Choisir Vitrine+</a>
+        </li>
+      </ul>
+
+      <div class="maintenance reveal">
+        <div class="maintenance__head">
+          <span class="icon-bubble icon-bubble--navy" aria-hidden="true"><svg><use href="#i-tools"/></svg></span>
+          <div>
+            <h3>Option hébergement &amp; maintenance</h3>
+            <p>Je garde votre site en ligne et à jour, vous n’avez plus à y penser.</p>
+          </div>
+        </div>
+        <ul>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Hébergement et nom de domaine inclus</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Sécurité et sauvegardes</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Petites modifications sur simple demande</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Sans engagement de durée</li>
+        </ul>
+        <p class="plan__price maintenance__price" style="border:0;margin:0;padding:0"><span class="plan__from">à partir de</span><span class="plan__amount"><span data-prix="maintenance">19</span>&nbsp;<small>€ / mois</small></span></p>
+      </div>
+
+      <p class="pricing__legal">Prix nets. TVA non applicable, article 293 B du CGI. Devis gratuit et personnalisé.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 7. FAQ ===================== -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="faq-title">Questions fréquentes</h2>
+        <p>Les questions que l’on me pose le plus souvent. Une autre question&nbsp;? Écrivez-moi, je réponds toujours.</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Je n’y connais rien en informatique, c’est grave&nbsp;?</summary>
+          <div class="faq__answer"><p>Pas du tout, c’est justement mon métier&nbsp;! Vous n’avez rien de technique à faire&nbsp;: on discute de votre commerce, vous m’envoyez quelques photos (même prises avec votre téléphone) et je m’occupe du reste. Je vous explique tout avec des mots simples.</p></div>
+        </details>
+        <details>
+          <summary>Combien de temps faut-il pour avoir mon site&nbsp;?</summary>
+          <div class="faq__answer"><p>Environ une semaine entre notre premier échange et la mise en ligne. Ce délai peut varier selon le temps nécessaire pour réunir vos photos et vos informations (horaires, prix, carte…).</p></div>
+        </details>
+        <details>
+          <summary>Est-ce que je pourrai modifier mon site&nbsp;?</summary>
+          <div class="faq__answer"><p>Oui. Avec l’option hébergement &amp; maintenance, il suffit de m’envoyer un message (nouveaux horaires, nouvelle carte, congés…) et je fais la modification pour vous. Si vous préférez faire certains changements vous-même, je peux aussi vous montrer comment.</p></div>
+        </details>
+        <details>
+          <summary>Que se passe-t-il après la mise en ligne&nbsp;?</summary>
+          <div class="faq__answer"><p>Je reste à vos côtés&nbsp;: je vérifie qu’il apparaît bien sur Google, je reste joignable pour vos questions et, si vous choisissez l’option maintenance, je m’occupe de l’hébergement, de la sécurité et des mises à jour.</p></div>
+        </details>
+        <details>
+          <summary>Faut-il payer tout d’un coup&nbsp;?</summary>
+          <div class="faq__answer"><p>Non. En général, un acompte est demandé au lancement et le solde à la mise en ligne, une fois que le site vous plaît. Un paiement en plusieurs fois est possible&nbsp;: on en parle ensemble, simplement.</p></div>
+        </details>
+        <details>
+          <summary>Je n’ai pas de belles photos, c’est un problème&nbsp;?</summary>
+          <div class="faq__answer"><p>Non. Je vous donne quelques conseils simples pour prendre de bonnes photos avec votre téléphone, et je les retouche pour qu’elles soient lumineuses et mettent en valeur votre commerce.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. CONTACT ===================== -->
+  <section class="section section--cream" id="contact" aria-labelledby="contact-title">
+    <div class="container contact">
+      <div class="contact__intro reveal">
+        <h2 id="contact-title">Parlons de votre commerce</h2>
+        <p>Laissez-moi un message&nbsp;: je vous recontacte sous 48&nbsp;h ouvrées pour en discuter, gratuitement et sans engagement.</p>
+        <ul class="contact__promises">
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Devis gratuit</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Aucun engagement</li>
+          <li><span class="check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>Des explications sans jargon</li>
+        </ul>
+        <div class="contact__direct">
+          <span class="icon-bubble" aria-hidden="true"><svg><use href="#i-mail"/></svg></span>
+          <div>
+            <p>Vous préférez écrire directement&nbsp;?</p>
+            <a href="mailto:contact@alvitrine.fr">contact@alvitrine.fr</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card reveal" style="--delay:.1s">
+        <!--
+          ============================================================
+          FORMULAIRE : votre identifiant Formspree se règle dans
+          assets/js/config.js  →  formspreeId: "VOTRE_IDENTIFIANT_FORMSPREE"
+          (Pour un fonctionnement même sans JavaScript, remplacez aussi
+          VOTRE_IDENTIFIANT_FORMSPREE dans l'attribut action ci-dessous.)
+          Tant que l'identifiant n'est pas renseigné, le formulaire ouvre
+          la messagerie du visiteur avec le message pré-rempli (mailto).
+          ============================================================
+        -->
+        <form id="contact-form" action="https://formspree.io/f/VOTRE_IDENTIFIANT_FORMSPREE" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Nouvelle demande depuis alvitrine.fr">
+          <div class="hp" aria-hidden="true">
+            <label for="gotcha">Ne pas remplir ce champ</label>
+            <input type="text" id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nom">Votre nom <span class="req" aria-hidden="true">*</span></label>
+              <input id="nom" name="nom" type="text" autocomplete="name" required aria-describedby="nom-error">
+              <p class="field__error" id="nom-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="commerce">Votre commerce <span class="req" aria-hidden="true">*</span></label>
+              <input id="commerce" name="commerce" type="text" autocomplete="organization" required placeholder="ex. Boulangerie du Centre" aria-describedby="commerce-error">
+              <p class="field__error" id="commerce-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="telephone">Téléphone <span class="hint">(pour que je vous rappelle)</span></label>
+              <input id="telephone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="telephone-error">
+              <p class="field__error" id="telephone-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+              <p class="field__error" id="email-error" role="alert"></p>
+            </div>
+            <div class="field field--full">
+              <label for="message">Votre message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="Parlez-moi de votre commerce et de ce que vous aimeriez sur votre site." aria-describedby="message-error"></textarea>
+              <p class="field__error" id="message-error" role="alert"></p>
+            </div>
+            <div class="field--full">
+              <button class="btn btn--primary btn--block" type="submit"><span>Envoyer ma demande</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              <p class="form-legal" style="margin-top:12px"><span class="req">*</span> Champs obligatoires. Indiquez au moins un téléphone ou un e-mail.
+                Vos informations servent uniquement à vous répondre. <a href="politique-de-confidentialite.html">En savoir plus</a>.</p>
+            </div>
+          </div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== 9. FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <!-- Logo monochrome blanc (logo/al-vitrine-monochrome-blanc.svg) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" width="450" height="120" role="img" aria-label="AL Vitrine">
+          <rect width="450" height="120" rx="16" fill="#1D3557"/>
+          <g fill="#FFFFFF">
+            <path d="M27 14 H40.5 Q43 14 42.6 16.5 L39.5 33 A13.75 11.5 0 0 1 12 33 L18.8 17.8 Q20.5 14 27 14 Z M51.5 14 H68.5 Q71 14 71.4 16.5 L73.75 33 A13.75 11.5 0 0 1 46.25 33 L48.6 16.5 Q49 14 51.5 14 Z M79.5 14 H93 Q99.5 14 101.2 17.8 L108 33 A13.75 11.5 0 0 1 80.5 33 L77.4 16.5 Q77 14 79.5 14 Z"/>
+            <path d="M18 54.5 A5.5 5.5 0 0 1 29 54.5 V88 A6 6 0 0 0 35 94 H59.5 A5.5 5.5 0 0 1 59.5 105 H35 A17 17 0 0 1 18 88 Z M91 54.5 A5.5 5.5 0 0 1 102 54.5 V60.5 A5.5 5.5 0 0 1 91 60.5 Z"/>
+            <path d="M66.71 63.72 L91.97 71.35 A1.95 1.95 0 0 1 91.92 75.1 L86.91 76.46 A1.8 1.8 0 0 0 86.11 79.47 L93.46 86.82 A3 3 0 0 1 93.46 91.06 L90.06 94.46 A3 3 0 0 1 85.82 94.46 L78.47 87.11 A1.8 1.8 0 0 0 75.46 87.91 L74.1 92.92 A1.95 1.95 0 0 1 70.35 92.97 L62.72 67.71 A3.2 3.2 0 0 1 66.71 63.72 Z"/>
+          </g>
+          <text x="126" y="79" font-family="'Nunito', 'Lato', 'Avenir Next Rounded', 'Segoe UI', system-ui, sans-serif" font-size="56" letter-spacing="-0.5" fill="#FFFFFF"><tspan font-weight="800">AL</tspan><tspan dx="11" font-weight="700">Vitrine</tspan></text>
+        </svg>
+        <p>Sites vitrines simples et soignés pour les commerces de proximité&nbsp;: boulangeries, coiffeurs, restaurants, artisans, instituts…</p>
+      </div>
+      <nav aria-label="Liens du pied de page">
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="#offre">Ce que je propose</a></li>
+          <li><a href="#realisations">Exemples</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:contact@alvitrine.fr">contact@alvitrine.fr</a></li>
+          <li><a href="#contact">Demander mon site</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p style="margin:0">© <span data-year>2026</span> AL Vitrine, micro-entreprise</p>
+      <ul>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+        <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

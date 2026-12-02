@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coupe &amp; Style – Salon de coiffure (exemple fictif · AL Vitrine)</title>
+  <meta name="description" content="Exemple de site vitrine réalisé par AL Vitrine pour un salon de coiffure fictif.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="../logo/al-vitrine-icone.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@400;500;600&display=swap">
+  <script>if (/capture/.test(location.search)) document.documentElement.className = "capture";</script>
+  <style>
+    :root{--ink:#141414;--ink-2:#4B4646;--blush:#EFD3CB;--blush-2:#F8EAE5;--gold:#9C7A45;--white:#fff}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;font-family:Jost,system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--white)}
+    h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
+    a{color:inherit}
+    :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+    .al-demo-bar{background:#1D3557;color:#fff;font:600 14px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}
+    .al-demo-bar a{color:#FFD9CB;font-weight:700}
+    .capture .al-demo-bar{display:none}
+
+    header{position:relative;z-index:2}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+    .logo{font-family:"DM Serif Display",serif;font-size:26px;text-decoration:none;letter-spacing:.01em}
+    .logo i{color:var(--gold)}
+    .nav ul{display:none;list-style:none;margin:0;padding:0;gap:34px;font-weight:500;text-transform:uppercase;font-size:13px;letter-spacing:.16em}
+    .nav ul a{text-decoration:none}
+    .rdv{background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+
+    .hero{display:grid;min-height:560px}
+    .hero__text{padding:40px 22px 56px;display:flex;flex-direction:column;justify-content:center}
+    .hero__text small{text-transform:uppercase;letter-spacing:.24em;font-size:12px;font-weight:600;color:var(--gold)}
+    .hero h1{font-size:clamp(48px,11vw,96px);margin:14px 0 18px}
+    .hero h1 i{color:var(--gold)}
+    .hero p{color:var(--ink-2);max-width:26em;font-size:18px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .b{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+    .b-1{background:var(--ink);color:#fff}.b-2{border:1px solid var(--ink)}
+    .hero__art{position:relative;background:var(--blush);min-height:340px;overflow:hidden}
+    .arch{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:62%;height:84%;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#E3B9AD,#D49F91)}
+    .arch2{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:44%;height:66%;border-radius:999px 999px 0 0;background:var(--blush-2)}
+    .scissors{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-30deg);width:30%}
+    .badge{position:absolute;left:22px;bottom:22px;background:#fff;padding:14px 18px;font-size:14px;box-shadow:0 20px 40px -20px #0005}
+    .badge strong{display:block;font-family:"DM Serif Display",serif;font-size:26px;font-weight:400;line-height:1}
+
+    section{padding:70px 0}
+    .head{display:flex;flex-direction:column;gap:6px;margin-bottom:36px}
+    .head small{text-transform:uppercase;letter-spacing:.24em;font-size:12px;font-weight:600;color:var(--gold)}
+    .head h2{font-size:clamp(36px,7vw,56px);margin:0}
+    .tarifs{display:grid;gap:40px}
+    .tarifs h3{font-size:28px;border-bottom:1px solid var(--ink);padding-bottom:10px}
+    .row{display:flex;align-items:baseline;gap:10px;padding:10px 0}
+    .row span:nth-child(2){flex:1;border-bottom:1px dotted #bbb;transform:translateY(-5px)}
+    .row b{font-weight:600}
+    .dark{background:var(--ink);color:#EDE7E4}
+    .dark h2,.dark h3{color:#fff}
+    .team{display:grid;gap:22px}
+    .member{display:flex;gap:18px;align-items:center}
+    .avatar{flex:none;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,var(--blush),#C58E80);display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:32px;color:var(--ink)}
+    .member p{margin:0;color:#BFB7B4}
+    .hours{display:grid;gap:30px}
+    .hours dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 28px}
+    .hours dt{font-weight:600}
+    .hours dd{margin:0;color:var(--ink-2)}
+    .cta{background:var(--blush-2);padding:34px;text-align:center}
+    .cta h3{font-size:32px}
+    footer{border-top:1px solid #eee;text-align:center;padding:28px 20px;font-size:14px;color:var(--ink-2)}
+
+    @media (min-width:880px){
+      .nav ul{display:flex}
+      .hero{grid-template-columns:1.05fr 1fr}
+      .hero__text{padding:40px 40px 40px max(22px,calc((100vw - 1180px)/2 + 22px))}
+      .tarifs{grid-template-columns:1fr 1fr;gap:70px}
+      .team{grid-template-columns:repeat(3,1fr)}
+      .hours{grid-template-columns:1fr 1fr;align-items:center;gap:60px}
+      section{padding:100px 0}
+    }
+  </style>
+</head>
+<body>
+  <div class="al-demo-bar">Exemple fictif réalisé par AL Vitrine · <a href="../index.html#realisations">← Retour au site AL Vitrine</a></div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#">Coupe <i>&amp;</i> Style</a>
+      <ul><li><a href="#tarifs">Tarifs</a></li><li><a href="#equipe">L'équipe</a></li><li><a href="#infos">Infos</a></li></ul>
+      <a class="rdv" href="#infos">Rendez-vous</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding:0">
+      <div class="hero__text">
+        <small>Salon de coiffure · Femme &amp; Homme</small>
+        <h1>Prenez soin <i>de vous</i></h1>
+        <p>Coupes, couleurs et coiffures de fête dans un salon lumineux et apaisant. Des conseils sincères, adaptés à vos cheveux.</p>
+        <div class="actions"><a class="b b-1" href="#infos">Prendre rendez-vous</a><a class="b b-2" href="#tarifs">Voir les tarifs</a></div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="arch"></div><div class="arch2"></div>
+        <svg class="scissors" viewBox="0 0 100 100" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"><circle cx="25" cy="78" r="13"/><circle cx="75" cy="78" r="13"/><path d="M33 68L70 10M67 68L30 10"/></svg>
+        <div class="badge"><strong>4,9 / 5</strong>sur 180 avis clients</div>
+      </div>
+    </section>
+
+    <section id="tarifs">
+      <div class="wrap">
+        <div class="head"><small>Prestations</small><h2>Nos tarifs</h2></div>
+        <div class="tarifs">
+          <div>
+            <h3>Femme</h3>
+            <div class="row"><span>Shampoing, coupe, brushing</span><span></span><b>42 €</b></div>
+            <div class="row"><span>Brushing</span><span></span><b>26 €</b></div>
+            <div class="row"><span>Couleur racines</span><span></span><b>38 €</b></div>
+            <div class="row"><span>Balayage</span><span></span><b>dès 65 €</b></div>
+            <div class="row"><span>Chignon, coiffure de fête</span><span></span><b>dès 45 €</b></div>
+          </div>
+          <div>
+            <h3>Homme &amp; Enfant</h3>
+            <div class="row"><span>Coupe homme</span><span></span><b>24 €</b></div>
+            <div class="row"><span>Coupe + taille de barbe</span><span></span><b>32 €</b></div>
+            <div class="row"><span>Enfant (– 12 ans)</span><span></span><b>16 €</b></div>
+            <div class="row"><span>Soin profond</span><span></span><b>12 €</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="equipe">
+      <div class="wrap">
+        <div class="head"><small>L'équipe</small><h2>Trois paires de mains expertes</h2></div>
+        <div class="team">
+          <div class="member"><div class="avatar" aria-hidden="true">N</div><div><h3>Nadia</h3><p>Fondatrice, spécialiste couleur</p></div></div>
+          <div class="member"><div class="avatar" aria-hidden="true">T</div><div><h3>Thomas</h3><p>Coupes homme et barbier</p></div></div>
+          <div class="member"><div class="avatar" aria-hidden="true">L</div><div><h3>Léa</h3><p>Chignons et coiffures de mariage</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="infos">
+      <div class="wrap hours">
+        <div>
+          <div class="head"><small>Infos pratiques</small><h2>Horaires</h2></div>
+          <dl>
+            <dt>Mardi – Vendredi</dt><dd>9 h – 19 h</dd>
+            <dt>Samedi</dt><dd>8 h 30 – 17 h</dd>
+            <dt>Dimanche, lundi</dt><dd>Fermé</dd>
+            <dt>Adresse</dt><dd>4 rue des Tilleuls, 00000 Votreville</dd>
+          </dl>
+        </div>
+        <div class="cta">
+          <h3>Un rendez-vous&nbsp;?</h3>
+          <p>Appelez-nous ou passez directement au salon&nbsp;: nous trouvons toujours un créneau.</p>
+          <div class="actions" style="justify-content:center"><a class="b b-1" href="tel:+33100000000">Appeler le 01 00 00 00 00</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Coupe &amp; Style · Commerce fictif — site d'exemple réalisé par AL Vitrine</footer>
+</body>
+</html>

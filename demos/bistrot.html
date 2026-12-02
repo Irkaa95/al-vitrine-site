@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bistrot du Marché – Cuisine maison (exemple fictif · AL Vitrine)</title>
+  <meta name="description" content="Exemple de site vitrine réalisé par AL Vitrine pour un restaurant fictif.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="../logo/al-vitrine-icone.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;800&family=Caveat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <script>if (/capture/.test(location.search)) document.documentElement.className = "capture";</script>
+  <style>
+    :root{--slate:#263330;--slate-2:#33433F;--chalk:#F3EFE4;--paper:#F7F1E3;--red:#A8322A;--red-d:#86251F;--green:#3F6B4E}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;font-size:18px;line-height:1.6;color:var(--slate);background:var(--paper)}
+    h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.1;margin:0 0 .4em}
+    a{color:inherit}
+    :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+    .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+    .al-demo-bar{background:#1D3557;color:#fff;font:600 14px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}
+    .al-demo-bar a{color:#FFD9CB;font-weight:700}
+    .capture .al-demo-bar{display:none}
+    .gingham{height:18px;background:
+      repeating-linear-gradient(90deg,#A8322A88 0 18px,transparent 18px 36px),
+      repeating-linear-gradient(0deg,#A8322A88 0 9px,transparent 9px 18px),#fff}
+
+    header{background:var(--paper)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+    .logo{text-decoration:none;font-family:Bitter,serif;font-weight:800;font-size:21px;line-height:1}
+    .logo small{display:block;font-family:Caveat,cursive;font-weight:700;font-size:19px;color:var(--red)}
+    .nav ul{display:none;list-style:none;margin:0;padding:0;gap:30px;font-weight:600}
+    .nav ul a{text-decoration:none}
+    .tel{background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px;font-size:16px}
+
+    .hero{padding:36px 0 60px}
+    .hero .wrap{display:grid;gap:34px;align-items:center}
+    .hero h1{font-size:clamp(42px,9vw,74px);font-weight:800;letter-spacing:-.01em}
+    .hero h1 span{font-family:Caveat,cursive;font-weight:700;color:var(--red);font-size:1.05em;display:block;letter-spacing:0}
+    .hero p{font-size:19px;max-width:30em}
+    .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .b{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:8px;text-decoration:none;font-weight:600}
+    .b-1{background:var(--red);color:#fff}.b-2{background:#fff;border:2px solid var(--slate)}
+    .board{position:relative;background:var(--slate);color:var(--chalk);border:12px solid #8A5A34;border-radius:10px;padding:26px 26px 30px;box-shadow:0 30px 50px -28px #000a;transform:rotate(1.2deg)}
+    .board h2{font-family:Caveat,cursive;font-weight:700;font-size:44px;text-align:center;margin-bottom:6px;color:#fff}
+    .board .date{text-align:center;font-family:Caveat,cursive;font-size:22px;opacity:.8;margin-bottom:14px}
+    .board ul{list-style:none;margin:0;padding:0;font-family:Caveat,cursive;font-size:27px;line-height:1.25}
+    .board li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed #ffffff30}
+    .board li span:last-child{white-space:nowrap}
+    .board .formule{margin-top:16px;text-align:center;font-family:Caveat,cursive;font-size:30px;color:#F4C9A9}
+
+    section{padding:66px 0}
+    .white{background:#fff}
+    .title{text-align:center;margin-bottom:34px}
+    .title h2{font-size:clamp(32px,6vw,46px)}
+    .title span{font-family:Caveat,cursive;font-size:28px;color:var(--red);font-weight:700}
+    .carte{display:grid;gap:26px}
+    .carte h3{font-size:24px;color:var(--red);border-bottom:2px solid var(--red);padding-bottom:6px}
+    .dish{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+    .dish em{display:block;font-style:normal;color:#5d6b67;font-size:16px}
+    .dish b{white-space:nowrap}
+    .terrasse{display:grid;gap:30px;align-items:center}
+    .scene{aspect-ratio:4/3;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(180deg,#BFD8E0 0 55%,#D9CDB4 55%)}
+    .awning{position:absolute;top:0;left:0;right:0;height:26%;background:repeating-linear-gradient(90deg,var(--red) 0 30px,#fff 30px 60px);clip-path:polygon(0 0,100% 0,100% 80%,95% 100%,90% 80%,85% 100%,80% 80%,75% 100%,70% 80%,65% 100%,60% 80%,55% 100%,50% 80%,45% 100%,40% 80%,35% 100%,30% 80%,25% 100%,20% 80%,15% 100%,10% 80%,5% 100%,0 80%)}
+    .table{position:absolute;bottom:14%;width:22%;height:6%;background:var(--green);border-radius:50%}
+    .table::after{content:"";position:absolute;left:46%;top:60%;width:8%;height:280%;background:var(--green)}
+    .hours{background:var(--slate);color:var(--chalk)}
+    .hours h2{color:#fff}
+    .hours .wrap{display:grid;gap:30px}
+    .hours table{width:100%;border-collapse:collapse}
+    .hours td{padding:10px 0;border-bottom:1px solid #ffffff22}
+    .hours td+td{text-align:right;font-weight:600}
+    footer{background:#1C2624;color:#C9CFC6;text-align:center;padding:26px 20px;font-size:15px}
+
+    @media (min-width:880px){
+      .nav ul{display:flex}
+      .hero{padding:60px 0 90px}
+      .hero .wrap{grid-template-columns:1.1fr .9fr;gap:60px}
+      .carte{grid-template-columns:repeat(3,1fr);gap:44px}
+      .terrasse{grid-template-columns:1fr 1fr;gap:60px}
+      .hours .wrap{grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+      section{padding:90px 0}
+    }
+  </style>
+</head>
+<body>
+  <div class="al-demo-bar">Exemple fictif réalisé par AL Vitrine · <a href="../index.html#realisations">← Retour au site AL Vitrine</a></div>
+  <div class="gingham" aria-hidden="true"></div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#">Bistrot du Marché<small>cuisine maison</small></a>
+      <ul><li><a href="#carte">La carte</a></li><li><a href="#terrasse">La terrasse</a></li><li><a href="#horaires">Horaires</a></li></ul>
+      <a class="tel" href="tel:+33100000000">Réserver</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Du marché <span>à votre assiette</span></h1>
+          <p>Chaque matin, nous faisons le marché pour vous proposer une cuisine de saison, généreuse et faite maison. Midi et soir, en salle ou en terrasse.</p>
+          <div class="acts"><a class="b b-1" href="tel:+33100000000">Réserver une table</a><a class="b b-2" href="#carte">Voir la carte</a></div>
+        </div>
+        <div class="board">
+          <h2>Menu du jour</h2>
+          <p class="date">mardi</p>
+          <ul>
+            <li><span>Velouté de potimarron</span><span>6 €</span></li>
+            <li><span>Blanquette à l'ancienne</span><span>15 €</span></li>
+            <li><span>Dos de cabillaud, beurre blanc</span><span>17 €</span></li>
+            <li><span>Tarte Tatin maison</span><span>6 €</span></li>
+          </ul>
+          <p class="formule">Entrée + plat + dessert : 21 €</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="white" id="carte">
+      <div class="wrap">
+        <div class="title"><span>fait maison</span><h2>La carte</h2></div>
+        <div class="carte">
+          <div>
+            <h3>Entrées</h3>
+            <div class="dish"><span>Œuf parfait<em>crème de champignons</em></span><b>8 €</b></div>
+            <div class="dish"><span>Terrine du chef<em>pickles maison</em></span><b>9 €</b></div>
+            <div class="dish"><span>Salade de chèvre chaud<em>miel et noix</em></span><b>10 €</b></div>
+          </div>
+          <div>
+            <h3>Plats</h3>
+            <div class="dish"><span>Entrecôte grillée<em>frites maison</em></span><b>22 €</b></div>
+            <div class="dish"><span>Poisson du marché<em>selon arrivage</em></span><b>19 €</b></div>
+            <div class="dish"><span>Risotto de saison<em>végétarien</em></span><b>16 €</b></div>
+          </div>
+          <div>
+            <h3>Desserts</h3>
+            <div class="dish"><span>Mousse au chocolat<em>à partager</em></span><b>7 €</b></div>
+            <div class="dish"><span>Crème brûlée<em>à la vanille</em></span><b>7 €</b></div>
+            <div class="dish"><span>Café gourmand</span><b>8 €</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="terrasse">
+      <div class="wrap terrasse">
+        <div class="scene" role="img" aria-label="Illustration de la terrasse ombragée">
+          <div class="awning"></div>
+          <div class="table" style="left:10%"></div><div class="table" style="left:40%"></div><div class="table" style="left:70%"></div>
+        </div>
+        <div>
+          <h2 style="font-size:clamp(30px,6vw,44px)">Une terrasse au cœur du marché</h2>
+          <p>Dès les beaux jours, profitez de nos 30 places en terrasse, face aux étals. Idéal pour un déjeuner au soleil ou un apéritif entre amis.</p>
+          <p><strong>Groupes et repas de famille</strong> : appelez-nous, on s'occupe de tout.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hours" id="horaires">
+      <div class="wrap">
+        <div>
+          <h2 style="font-size:clamp(30px,6vw,44px)">Horaires</h2>
+          <p>8 place du Marché, 00000 Votreville</p>
+          <a class="b b-1" href="tel:+33100000000">01 00 00 00 00</a>
+        </div>
+        <table>
+          <tr><td>Mardi – Jeudi</td><td>12 h – 14 h · 19 h – 22 h</td></tr>
+          <tr><td>Vendredi – Samedi</td><td>12 h – 14 h 30 · 19 h – 23 h</td></tr>
+          <tr><td>Dimanche</td><td>12 h – 15 h</td></tr>
+          <tr><td>Lundi</td><td>Fermé</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>Bistrot du Marché · Commerce fictif — site d'exemple réalisé par AL Vitrine</footer>
+</body>
+</html>

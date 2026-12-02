@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Copeaux &amp; Cie – Menuiserie sur mesure (exemple fictif · AL Vitrine)</title>
+  <meta name="description" content="Exemple de site vitrine réalisé par AL Vitrine pour un artisan menuisier fictif.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="../logo/al-vitrine-icone.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+  <script>if (/capture/.test(location.search)) document.documentElement.className = "capture";</script>
+  <style>
+    :root{--forest:#24392D;--forest-2:#2F4A3A;--wood:#B47A45;--wood-l:#D9AE7E;--sand:#F3EDE3;--char:#1E1E1C}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--char);background:var(--sand)}
+    h1,h2,h3{line-height:1.05;margin:0 0 .45em}
+    h1,h2{font-family:"Archivo Black",Archivo,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.01em}
+    h3{font-weight:800}
+    a{color:inherit}
+    :focus-visible{outline:3px solid var(--wood);outline-offset:3px}
+    .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+    .al-demo-bar{background:#1D3557;color:#fff;font:600 14px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}
+    .al-demo-bar a{color:#FFD9CB;font-weight:700}
+    .capture .al-demo-bar{display:none}
+    .grain{background:
+      repeating-radial-gradient(ellipse at 20% 120%,#00000000 0 14px,#0000000f 15px 16px),
+      repeating-linear-gradient(92deg,#ffffff00 0 22px,#ffffff10 23px 24px),var(--wood)}
+
+    header{background:var(--forest);color:#fff}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+    .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:17px;line-height:1.05}
+    .logo i{display:block;font-style:normal;font-family:Archivo,sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;color:var(--wood-l)}
+    .logo svg{width:38px;height:38px;flex:none}
+    .nav ul{display:none;list-style:none;margin:0;padding:0;gap:30px;font-weight:600}
+    .nav ul a{text-decoration:none}
+    .devis{background:var(--wood);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:4px;font-size:15px}
+
+    .hero{background:var(--forest);color:#fff;padding:30px 0 0;overflow:hidden}
+    .hero .wrap{display:grid;gap:30px}
+    .hero h1{font-size:clamp(40px,9.5vw,82px)}
+    .hero h1 span{color:var(--wood-l)}
+    .hero p{font-size:19px;color:#D7E0D8;max-width:30em}
+    .acts{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+    .b{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:4px;text-decoration:none;font-weight:800}
+    .b-1{background:var(--wood);color:#fff}.b-2{border:2px solid #ffffff66;color:#fff}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid #ffffff22}
+    .stats div{padding:20px 10px 26px 0}
+    .stats strong{display:block;font-family:"Archivo Black",sans-serif;font-size:clamp(26px,6vw,40px);color:var(--wood-l);line-height:1}
+    .stats span{font-size:14px;color:#C7D3C9}
+    .plank{border-radius:6px 6px 0 0;min-height:280px;position:relative;align-self:end}
+    .plank svg{position:absolute;inset:0;margin:auto;width:58%;opacity:.95}
+
+    section{padding:66px 0}
+    .title{margin-bottom:34px;max-width:640px}
+    .title small{display:block;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--wood);font-size:13px;margin-bottom:8px}
+    .title h2{font-size:clamp(30px,6vw,48px)}
+    .services{display:grid;gap:2px;background:#d8cfc0;border:2px solid #d8cfc0}
+    .service{background:#fff;padding:28px 24px}
+    .service .n{font-family:"Archivo Black",sans-serif;color:var(--wood);font-size:15px}
+    .service h3{font-size:22px;margin-top:8px}
+    .service p{margin:0;color:#55524c}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .tile{position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;display:flex;align-items:flex-end}
+    .tile span{position:relative;margin:12px;background:#ffffffee;padding:6px 10px;border-radius:4px;font-weight:800;font-size:14px}
+    .tile.big{grid-column:span 2;aspect-ratio:2/1}
+    .t2{background:repeating-linear-gradient(180deg,#8E5B30 0 26px,#7A4D27 26px 28px)}
+    .t3{background:linear-gradient(135deg,#E7DCCB 0 50%,#CDBA9E 50%)}
+    .t4{background:repeating-linear-gradient(45deg,#2F4A3A 0 18px,#3A5A47 18px 36px)}
+    .zone{background:#fff}
+    .zone .wrap{display:grid;gap:30px;align-items:center}
+    .towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+    .towns li{background:var(--sand);padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px}
+    .form{background:var(--forest);color:#fff;padding:26px;border-radius:8px}
+    .form h3{font-size:24px}
+    .form label{display:block;font-weight:600;font-size:15px;margin:12px 0 6px}
+    .form input,.form textarea{width:100%;padding:12px 14px;border-radius:4px;border:0;font:inherit;background:#fff;color:var(--char)}
+    .form button{margin-top:16px;width:100%;border:0;cursor:pointer;font:inherit}
+    footer{background:var(--char);color:#BDB8AE;text-align:center;padding:26px 20px;font-size:15px}
+
+    @media (min-width:880px){
+      .nav ul{display:flex}
+      .hero{padding:60px 0 0}
+      .hero .wrap{grid-template-columns:1.25fr .75fr;gap:56px}
+      .services{grid-template-columns:repeat(4,1fr)}
+      .gallery{grid-template-columns:repeat(4,1fr)}
+      .tile.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+      .zone .wrap{grid-template-columns:1fr 1fr;gap:60px}
+      section{padding:90px 0}
+    }
+  </style>
+</head>
+<body>
+  <div class="al-demo-bar">Exemple fictif réalisé par AL Vitrine · <a href="../index.html#realisations">← Retour au site AL Vitrine</a></div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#B47A45"/><path d="M9 28l14-14 4 4-14 14H9z" fill="#fff"/><path d="M25 12l3-3 3 3-3 3z" fill="#D9AE7E"/></svg>
+        <span>Copeaux &amp; Cie<i>Menuiserie</i></span>
+      </a>
+      <ul><li><a href="#savoir-faire">Savoir-faire</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#zone">Zone</a></li></ul>
+      <a class="devis" href="#devis">Devis gratuit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:0">
+      <div class="wrap">
+        <div>
+          <h1>Le bois,<br><span>sur mesure</span><br>pour chez vous</h1>
+          <p>Cuisines, placards, escaliers, restauration de meubles anciens : un artisan menuisier qui prend le temps de bien faire, du dessin à la pose.</p>
+          <div class="acts"><a class="b b-1" href="#devis">Demander un devis</a><a class="b b-2" href="#realisations">Voir les réalisations</a></div>
+          <div class="stats">
+            <div><strong>25 ans</strong><span>de métier</span></div>
+            <div><strong>400+</strong><span>chantiers</span></div>
+            <div><strong>48 h</strong><span>pour un devis</span></div>
+          </div>
+        </div>
+        <div class="plank grain" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 70l38-38 12 12-38 38H18z"/><path d="M62 26l8-8 12 12-8 8"/><path d="M30 70l8 8"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="savoir-faire">
+      <div class="wrap">
+        <div class="title"><small>Savoir-faire</small><h2>Ce que je fabrique</h2></div>
+        <div class="services">
+          <div class="service"><span class="n">01</span><h3>Cuisines</h3><p>Façades, plans de travail et rangements pensés pour votre pièce.</p></div>
+          <div class="service"><span class="n">02</span><h3>Placards &amp; dressings</h3><p>Chaque centimètre utilisé, même sous les combles.</p></div>
+          <div class="service"><span class="n">03</span><h3>Escaliers</h3><p>Droits, tournants ou suspendus, en chêne ou en hêtre.</p></div>
+          <div class="service"><span class="n">04</span><h3>Restauration</h3><p>Redonner vie aux meubles de famille.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" style="padding-top:0">
+      <div class="wrap">
+        <div class="title"><small>Réalisations</small><h2>Quelques chantiers récents</h2></div>
+        <div class="gallery">
+          <div class="tile big grain"><span>Cuisine en chêne massif</span></div>
+          <div class="tile t2"><span>Escalier quart tournant</span></div>
+          <div class="tile t3"><span>Dressing sous pente</span></div>
+          <div class="tile t4"><span>Bibliothèque murale</span></div>
+          <div class="tile grain" style="filter:hue-rotate(-8deg) brightness(.85)"><span>Buffet restauré</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="zone" id="zone">
+      <div class="wrap">
+        <div>
+          <div class="title" style="margin-bottom:10px"><small>Zone d'intervention</small><h2>Je me déplace autour de Votreville</h2></div>
+          <p>Dans un rayon de 30 km autour de l'atelier. Visite et devis gratuits, sans engagement.</p>
+          <ul class="towns"><li>Votreville</li><li>Saint-Exemple</li><li>Le Bourg</li><li>Villeneuve</li><li>Les Prés</li></ul>
+        </div>
+        <form class="form" id="devis" onsubmit="event.preventDefault(); alert('Ceci est un site de démonstration : le formulaire n\'envoie rien.');">
+          <h3>Demande de devis</h3>
+          <label for="n">Nom</label><input id="n" autocomplete="name">
+          <label for="t">Téléphone</label><input id="t" type="tel" autocomplete="tel">
+          <label for="p">Votre projet</label><textarea id="p" rows="3"></textarea>
+          <button class="b b-1" type="submit">Envoyer ma demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>Atelier Copeaux &amp; Cie · Commerce fictif — site d'exemple réalisé par AL Vitrine</footer>
+</body>
+</html>
