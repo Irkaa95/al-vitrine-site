@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diarima Prestige | Conciergerie privée de luxe à Marrakech</title>
+<meta name="description" content="Conciergerie privée haut de gamme à Marrakech : villas et riads, chauffeur privé, restaurants, excursions, bien-être et séjours sur mesure. Demande sur WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Diarima Prestige | Conciergerie privée à Marrakech">
+<meta property="og:description" content="Séjours sur mesure, hébergements de standing et expériences exclusives à Marrakech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TravelAgency","name":"Diarima Prestige","description":"Conciergerie privée haut de gamme à Marrakech","telephone":"+212722697874","email":"diarima.prestige@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Marrakech","addressCountry":"MA"},"areaServed":"Marrakech","sameAs":["https://www.instagram.com/diarimaprestige/"]}
+</script>
+<style>
+/* MAQUETTE 1 « Riad » : crème lumineux, arches marocaines, lignes dorées fines */
+:root{
+  --creme:#F7F1E8; --beige:#EADFCF; --sable:#D8C6AB; --noir:#16130F; --encre:#3A332B;
+  --or:#A8844C; --or-clair:#C9A96E; --blanc:#FFFDF9;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+  --w:1180px;
+}
+html[dir=rtl]{ --serif:"Amiri",serif; --sans:"Noto Naskh Arabic",system-ui,sans-serif; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--encre);background:var(--creme);line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased}
+html[dir=rtl] body{font-size:18px;font-weight:400}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(var(--w),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--noir);line-height:1.15}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}
+.kicker{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--or);font-weight:400}
+html[dir=rtl] .kicker{letter-spacing:0;font-size:.95rem}
+.lead{max-width:56ch;color:var(--encre)}
+.center{text-align:center}.center .lead{margin-inline:auto}
+section{padding:112px 0}
+.rule{width:56px;height:1px;background:var(--or);margin:24px auto}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;font:400 .82rem var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid var(--noir);transition:background .3s,color .3s}
+html[dir=rtl] .btn{letter-spacing:0;font-size:1rem}
+.btn-dark{background:var(--noir);color:var(--creme)}
+.btn-dark:hover{background:var(--or);border-color:var(--or)}
+.btn-line{color:var(--noir)}
+.btn-line:hover{background:var(--noir);color:var(--creme)}
+.btn svg{width:18px;height:18px}
+
+/* En-tête */
+.top{position:sticky;top:0;z-index:50;background:var(--creme);border-bottom:1px solid var(--beige)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
+/* LOGO : remplacer ce bloc texte par le logo fourni par la cliente (logo.svg) */
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{display:block;font:500 1.6rem var(--serif);letter-spacing:.2em;color:var(--noir)}
+.logo span{display:block;font-size:.6rem;letter-spacing:.5em;color:var(--or);margin-top:6px}
+.site-nav{display:flex;align-items:center;gap:32px}
+.site-nav a{text-decoration:none;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+html[dir=rtl] .site-nav a{letter-spacing:0;font-size:1rem}
+.site-nav a:not(.btn):hover{color:var(--or)}
+.langs{display:flex;gap:2px;border:1px solid var(--sable)}
+.langs button{background:none;border:0;padding:6px 10px;font:400 .75rem var(--sans);letter-spacing:.1em;cursor:pointer;color:var(--encre)}
+.langs button[aria-pressed=true]{background:var(--noir);color:var(--creme)}
+.menu-toggle{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px}
+.menu-toggle span{display:block;width:24px;height:1px;background:var(--noir);margin:6px auto}
+
+/* Photos provisoires : remplacer chaque .ph par <img src="..." alt="..."> */
+.ph{position:relative;background:linear-gradient(160deg,#E3D5BF,#CDB896);display:flex;align-items:center;justify-content:center;overflow:hidden;color:rgba(22,19,15,.55);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.ph::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.35) 1px,transparent 0);background-size:14px 14px}
+.ph span{position:relative;padding:8px 14px;border:1px solid rgba(22,19,15,.25)}
+.arch{border-radius:999px 999px 0 0}
+
+/* Hero */
+.hero{padding:72px 0 112px;text-align:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);max-width:16ch;margin:20px auto 24px;font-weight:400}
+.hero .lead{margin:0 auto 40px}
+.hero .actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hero-visual{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:24px;align-items:end;margin-top:80px}
+.hero-visual .ph:nth-child(1){height:340px}
+.hero-visual .ph:nth-child(2){height:480px}
+.hero-visual .ph:nth-child(3){height:340px}
+
+/* La maison */
+.about{background:var(--blanc)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center}
+.about .ph{height:560px}
+.about p+p{margin-top:16px}
+.facts{list-style:none;margin-top:40px;border-top:1px solid var(--beige)}
+.facts li{padding:16px 0;border-bottom:1px solid var(--beige);font-family:var(--serif);font-size:1.35rem;color:var(--noir);display:flex;gap:16px;align-items:baseline}
+.facts li::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--or);flex:none;translate:0 -3px}
+
+/* Prestations */
+.services-list{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--sable)}
+.svc{padding:40px 32px 48px;border-bottom:1px solid var(--sable);border-inline-end:1px solid var(--sable)}
+.svc:nth-child(3n){border-inline-end:0}
+.svc .num{font-family:var(--serif);font-style:italic;color:var(--or);font-size:1.1rem}
+.svc h3{font-size:1.7rem;margin:12px 0 10px}
+
+/* Expériences */
+.exp{background:var(--noir);color:#D9CFC0}
+.exp h2,.exp h3{color:var(--creme)}
+.exp .lead{color:#BFB3A2}
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px}
+.exp-card .ph{height:300px;background:linear-gradient(160deg,#3B342B,#221E19);color:rgba(247,241,232,.5)}
+.exp-card .ph span{border-color:rgba(247,241,232,.25)}
+.exp-card h3{font-size:1.5rem;margin-top:16px;font-weight:400}
+
+/* Galerie */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:240px;gap:16px;margin-top:56px}
+.gallery-grid .ph:nth-child(1),.gallery-grid .ph:nth-child(3){grid-row:span 2}
+.gallery-grid .ph:nth-child(5){grid-column:span 2}
+
+/* Étapes */
+.steps{background:var(--beige)}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:64px;text-align:center}
+.steps-grid .n{font-family:var(--serif);font-size:3.4rem;color:var(--or);line-height:1}
+.steps-grid h3{font-size:1.6rem;margin:12px 0 8px}
+
+/* Formulaire */
+.form-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--encre);font-weight:400}
+html[dir=rtl] label{letter-spacing:0;font-size:.95rem}
+input,select,textarea{font:inherit;font-weight:400;font-size:1rem;color:var(--noir);background:transparent;border:0;border-bottom:1px solid var(--sable);padding:10px 2px;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--or)}
+textarea{resize:vertical;min-height:110px}
+form .btn{grid-column:1/-1;justify-content:center;cursor:pointer;margin-top:8px}
+.note{grid-column:1/-1;font-size:.9rem}
+.note a{color:var(--or)}
+
+/* Contact */
+.contact{background:var(--blanc);text-align:center}
+.contact-links{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--beige)}
+.contact-links a{padding:40px 16px;text-decoration:none;border-inline-end:1px solid var(--beige);transition:background .3s}
+.contact-links a:last-child{border-inline-end:0}
+.contact-links a:hover{background:var(--creme)}
+.contact-links small{display:block;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:8px}
+.contact-links strong{font:400 1.35rem var(--serif);color:var(--noir);direction:ltr;unicode-bidi:isolate}
+
+footer{background:var(--noir);color:#A99E8E;padding:48px 0;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo b{color:var(--creme);font-size:1.2rem}
+footer a{text-decoration:none}footer a:hover{color:var(--creme)}
+
+
+/* Résidence Lutecia */
+.lutecia{background:var(--blanc)}
+.lut-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:88px;align-items:center}
+.lut-photos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:380px 220px;gap:16px}
+.lut-photos .ph:first-child{grid-column:1/-1}
+.lut-stats{display:grid;grid-template-columns:repeat(4,1fr);margin:36px 0 28px;border-block:1px solid var(--beige)}
+.lut-stats div{padding:20px 8px;text-align:center;border-inline-end:1px solid var(--beige)}
+.lut-stats div:last-child{border-inline-end:0}
+.lut-stats b{display:block;font:500 1.9rem var(--serif);color:var(--noir);line-height:1.1;white-space:nowrap}
+.lut-stats span{font-size:.85rem}
+.lut-loc{font-family:var(--serif);font-size:1.3rem;color:var(--noir)}
+.lut-dist{list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;margin:6px 0 28px;font-size:.95rem}
+.lut-dist li::before{content:"";display:inline-block;width:5px;height:5px;background:var(--or);transform:rotate(45deg);margin-inline-end:10px;translate:0 -3px}
+.lut-price{margin-bottom:28px;font-size:.95rem}
+.lut-price strong{font:500 2.2rem var(--serif);color:var(--or);margin-inline-start:6px}
+@media (max-width:980px){.lut-grid{grid-template-columns:1fr;gap:48px}}
+@media (max-width:640px){.lut-stats{grid-template-columns:1fr 1fr}.lut-stats div:nth-child(2){border-inline-end:0}.lut-stats div:nth-child(-n+2){border-bottom:1px solid var(--beige)}.lut-photos{grid-template-rows:300px 160px}}
+
+.ph.has-img::before{display:none}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* WhatsApp flottant */
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph.has-img::after{z-index:1}
+.wa-float{position:fixed;bottom:24px;inset-inline-end:24px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--noir);color:var(--creme);display:grid;place-items:center;box-shadow:0 8px 24px rgba(22,19,15,.25);transition:background .3s}
+.wa-float:hover{background:var(--or)}
+.wa-float svg{width:26px;height:26px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+@media (max-width:980px){
+  .site-nav{position:fixed;inset:84px 0 auto 0;background:var(--creme);flex-direction:column;padding:32px 24px 40px;gap:24px;border-bottom:1px solid var(--beige);display:none}
+  .site-nav.open{display:flex}
+  .menu-toggle{display:block}
+  .about .wrap,.form-wrap{grid-template-columns:1fr;gap:48px}
+  .about .ph{height:420px}
+  .services-list,.exp-grid{grid-template-columns:1fr 1fr}
+  .svc:nth-child(3n){border-inline-end:1px solid var(--sable)}
+  .svc:nth-child(2n){border-inline-end:0}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid .ph:nth-child(3){grid-row:auto}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:80px 0}
+  .hero-visual{grid-template-columns:1fr 1fr;margin-top:56px}
+  .hero-visual .ph:nth-child(1){display:none}
+  .hero-visual .ph:nth-child(2){height:340px}
+  .hero-visual .ph:nth-child(3){height:260px}
+  .services-list,.exp-grid,.steps-grid,.contact-links,form{grid-template-columns:1fr}
+  .svc{border-inline-end:0!important;padding:32px 8px}
+  .contact-links a{border-inline-end:0;border-bottom:1px solid var(--beige)}
+  .gallery-grid{grid-auto-rows:160px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Diarima Prestige"><b>DIARIMA</b><span>PRESTIGE</span></a>
+    <nav class="site-nav" aria-label="Menu">
+      <a href="#maison" data-i18n="nav.about">La maison</a>
+      <a href="#prestations" data-i18n="nav.services">Prestations</a>
+      <a href="#lutecia" data-i18n="nav.villa">Villas</a>
+      <a href="#experiences" data-i18n="nav.experiences">Expériences</a>
+      <a href="#galerie" data-i18n="nav.gallery">Galerie</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <div class="langs" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">ع</button>
+      </div>
+    </nav>
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker" data-i18n="hero.kicker">Conciergerie privée · Marrakech</p>
+    <h1 data-i18n="hero.title">Votre séjour à Marrakech, pensé dans les moindres détails</h1>
+    <p class="lead" data-i18n="hero.lead"></p>
+    <div class="actions">
+      <a class="btn btn-dark" data-wa target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.2-.2-.5-.4Z"/></svg>
+        <span data-i18n="hero.cta1">Écrire sur WhatsApp</span></a>
+      <a class="btn btn-line" href="#prestations" data-i18n="hero.cta2">Découvrir nos prestations</a>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ph arch has-img"><img src="img/lutecia-piscine-3-1600.webp" srcset="img/lutecia-piscine-3-800.webp 800w, img/lutecia-piscine-3-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Villa et piscine au soleil, Résidence Lutecia" loading="eager" fetchpriority="high" decoding="async"></div>
+      <div class="ph arch has-img"><img src="img/lutecia-piscine-1-1600.webp" srcset="img/lutecia-piscine-1-800.webp 800w, img/lutecia-piscine-1-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Villa de la Résidence Lutecia et sa piscine privée" loading="eager" fetchpriority="high" decoding="async"></div>
+      <div class="ph arch has-img"><img src="img/lutecia-salon-1-1600.webp" srcset="img/lutecia-salon-1-800.webp 800w, img/lutecia-salon-1-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salon lumineux d'une villa" loading="eager" fetchpriority="high" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="maison">
+  <div class="wrap">
+    <div class="ph arch reveal has-img"><img src="img/lutecia-entree-1600.webp" srcset="img/lutecia-entree-800.webp 800w, img/lutecia-entree-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Entrée d'une villa Lutecia" loading="lazy" decoding="async"></div>
+    <div class="reveal">
+      <p class="kicker" data-i18n="nav.about">La maison</p>
+      <h2 data-i18n="about.title"></h2>
+      <p data-i18n="about.p1"></p>
+      <p data-i18n="about.p2"></p>
+      <ul class="facts">
+        <li data-i18n="about.f1"></li><li data-i18n="about.f2"></li><li data-i18n="about.f3"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="prestations">
+  <div class="wrap center">
+    <h2 data-i18n="services.title"></h2>
+    <div class="rule"></div>
+    <p class="lead" data-i18n="services.lead"></p>
+  </div>
+  <div class="wrap services-list reveal">
+    <article class="svc"><span class="num">01</span><h3 data-i18n="s1.t"></h3><p data-i18n="s1.d"></p></article>
+    <article class="svc"><span class="num">02</span><h3 data-i18n="s2.t"></h3><p data-i18n="s2.d"></p></article>
+    <article class="svc"><span class="num">03</span><h3 data-i18n="s3.t"></h3><p data-i18n="s3.d"></p></article>
+    <article class="svc"><span class="num">04</span><h3 data-i18n="s4.t"></h3><p data-i18n="s4.d"></p></article>
+    <article class="svc"><span class="num">05</span><h3 data-i18n="s5.t"></h3><p data-i18n="s5.d"></p></article>
+    <article class="svc"><span class="num">06</span><h3 data-i18n="s6.t"></h3><p data-i18n="s6.d"></p></article>
+  </div>
+</section>
+
+<section class="lutecia" id="lutecia">
+  <div class="wrap lut-grid">
+    <div class="lut-photos reveal">
+      <!-- Photos Lutecia : remplacer chaque .ph par <img src="img/lutecia-1.webp" alt="..."> -->
+      <div class="ph arch has-img"><img src="img/lutecia-piscine-2-1600.webp" srcset="img/lutecia-piscine-2-800.webp 800w, img/lutecia-piscine-2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Piscine chauffée de 17 mètres, Résidence Lutecia" loading="lazy" decoding="async"></div>
+      <div class="ph has-img"><img src="img/lutecia-chambre-1-1600.webp" srcset="img/lutecia-chambre-1-800.webp 800w, img/lutecia-chambre-1-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Suite avec vue sur la piscine" loading="lazy" decoding="async"></div>
+      <div class="ph has-img"><img src="img/lutecia-cuisine-1-1600.webp" srcset="img/lutecia-cuisine-1-800.webp 800w, img/lutecia-cuisine-1-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Cuisine équipée avec îlot central" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="reveal">
+      <p class="kicker" data-i18n="lut.kicker"></p>
+      <h2 data-i18n="lut.title"></h2>
+      <p class="lead" data-i18n="lut.lead"></p>
+      <p style="margin-top:16px" data-i18n="lut.p"></p>
+        <div class="lut-stats">
+          <div><b>6</b><span data-i18n="lut.s1"></span></div>
+          <div><b>3–4</b><span data-i18n="lut.s2"></span></div>
+          <div><b>1&nbsp;000&nbsp;m²</b><span data-i18n="lut.s3"></span></div>
+          <div><b>17&nbsp;m</b><span data-i18n="lut.s4"></span></div>
+        </div>
+        <p class="lut-loc"><span data-i18n="lut.loc"></span></p>
+        <ul class="lut-dist"><li data-i18n="lut.d1"></li><li data-i18n="lut.d2"></li><li data-i18n="lut.d3"></li></ul>
+      <div class="lut-price"><span data-i18n="lut.from"></span> <strong>400&nbsp;€</strong></div>
+      <a class="btn btn-dark" href="#reservation" data-pick="lutecia" data-i18n="lut.cta"></a>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="experiences">
+  <div class="wrap center">
+    <h2 data-i18n="exp.title"></h2>
+    <div class="rule"></div>
+    <p class="lead" data-i18n="exp.lead"></p>
+  </div>
+  <div class="wrap exp-grid">
+    <div class="exp-card reveal"><div class="ph arch"><span data-i18n="photo"></span></div><h3 data-i18n="e1"></h3></div>
+    <div class="exp-card reveal"><div class="ph arch"><span data-i18n="photo"></span></div><h3 data-i18n="e2"></h3></div>
+    <div class="exp-card reveal"><div class="ph arch"><span data-i18n="photo"></span></div><h3 data-i18n="e3"></h3></div>
+    <div class="exp-card reveal"><div class="ph arch"><span data-i18n="photo"></span></div><h3 data-i18n="e4"></h3></div>
+    <div class="exp-card reveal"><div class="ph arch"><span data-i18n="photo"></span></div><h3 data-i18n="e5"></h3></div>
+    <div class="exp-card reveal"><div class="ph arch"><span data-i18n="photo"></span></div><h3 data-i18n="e6"></h3></div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap center">
+    <h2 data-i18n="gallery.title"></h2>
+    <div class="rule"></div>
+    <p class="lead" data-i18n="gallery.lead"></p>
+  </div>
+  <div class="wrap gallery-grid reveal">
+    <div class="ph has-img"><img src="img/lutecia-piscine-4-1600.webp" srcset="img/lutecia-piscine-4-800.webp 800w, img/lutecia-piscine-4-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Vue d'ensemble d'une villa et de son jardin" loading="lazy" decoding="async"></div><div class="ph has-img"><img src="img/lutecia-salon-2-1600.webp" srcset="img/lutecia-salon-2-800.webp 800w, img/lutecia-salon-2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salon et salle à manger d'une villa" loading="lazy" decoding="async"></div>
+    <div class="ph has-img"><img src="img/lutecia-chambre-3-1600.webp" srcset="img/lutecia-chambre-3-800.webp 800w, img/lutecia-chambre-3-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Suite au papier peint graphique" loading="lazy" decoding="async"></div><div class="ph has-img"><img src="img/lutecia-patio-1600.webp" srcset="img/lutecia-patio-800.webp 800w, img/lutecia-patio-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Patio intérieur planté de cactus" loading="lazy" decoding="async"></div>
+    <div class="ph has-img"><img src="img/lutecia-sdb-1-1600.webp" srcset="img/lutecia-sdb-1-800.webp 800w, img/lutecia-sdb-1-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salle de bains en pierre" loading="lazy" decoding="async"></div><div class="ph has-img"><img src="img/lutecia-salle-a-manger-1600.webp" srcset="img/lutecia-salle-a-manger-800.webp 800w, img/lutecia-salle-a-manger-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salle à manger d'une villa" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap center">
+    <h2 data-i18n="steps.title"></h2>
+    <div class="rule"></div>
+  </div>
+  <div class="wrap steps-grid">
+    <div class="reveal"><div class="n">I</div><h3 data-i18n="st1.t"></h3><p data-i18n="st1.d"></p></div>
+    <div class="reveal"><div class="n">II</div><h3 data-i18n="st2.t"></h3><p data-i18n="st2.d"></p></div>
+    <div class="reveal"><div class="n">III</div><h3 data-i18n="st3.t"></h3><p data-i18n="st3.d"></p></div>
+  </div>
+</section>
+
+<section id="reservation">
+  <div class="wrap form-wrap">
+    <div class="reveal">
+      <h2 data-i18n="form.title"></h2>
+      <p class="lead" data-i18n="form.lead"></p>
+    </div>
+    <form id="demande" class="reveal" novalidate>
+      <div class="field"><label for="nom" data-i18n="form.name"></label><input id="nom" name="nom" required autocomplete="name"></div>
+      <div class="field"><label for="tel" data-i18n="form.phone"></label><input id="tel" name="tel" type="tel" required autocomplete="tel"></div>
+      <div class="field"><label for="arrivee" data-i18n="form.arrival"></label><input id="arrivee" name="arrivee" type="date"></div>
+      <div class="field"><label for="depart" data-i18n="form.departure"></label><input id="depart" name="depart" type="date"></div>
+      <div class="field"><label for="personnes" data-i18n="form.guests"></label><input id="personnes" name="personnes" type="number" min="1" inputmode="numeric"></div>
+      <div class="field"><label for="service" data-i18n="form.service"></label>
+        <select id="service" name="service">
+          <option data-i18n="form.opt.stay"></option><option value="lutecia" data-i18n="form.opt.lut"></option><option data-i18n="form.opt.home"></option><option data-i18n="form.opt.car"></option>
+          <option data-i18n="form.opt.food"></option><option data-i18n="form.opt.act"></option><option data-i18n="form.opt.spa"></option><option data-i18n="form.opt.other"></option>
+        </select></div>
+      <div class="field full"><label for="message" data-i18n="form.message"></label><textarea id="message" name="message" data-i18n-ph="form.placeholder"></textarea></div>
+      <button class="btn btn-dark" type="submit" data-i18n="form.submit">Envoyer ma demande sur WhatsApp</button>
+      <p class="note"><a data-mail data-i18n="form.note"></a></p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-i18n="contact.title"></h2>
+    <div class="rule"></div>
+    <p class="lead" data-i18n="contact.lead"></p>
+    <div class="contact-links">
+      <a data-wa target="_blank" rel="noopener"><small data-i18n="contact.wa"></small><strong>+212 722 697 874</strong></a>
+      <a data-mail><small data-i18n="contact.mail"></small><strong>diarima.prestige@gmail.com</strong></a>
+      <a data-ig target="_blank" rel="noopener"><small data-i18n="contact.ig"></small><strong>@diarimaprestige</strong></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo"><b>DIARIMA PRESTIGE</b></a>
+    <span data-i18n="contact.city">Marrakech, Maroc</span>
+    <span>© <span id="year"></span> Diarima Prestige. <span data-i18n="footer.rights"></span> · <a href="#" data-i18n="footer.legal">Mentions légales</a></span>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa target="_blank" rel="noopener" data-i18n-aria="float.wa" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.2-.2-.5-.4Z"/></svg>
+</a>
+
+<script>
+/*I18N*/
+</script>
+</body>
+</html>

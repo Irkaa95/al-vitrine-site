@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diarima Prestige | Conciergerie privée de luxe à Marrakech</title>
+<meta name="description" content="Conciergerie privée haut de gamme à Marrakech : villas et riads, chauffeur privé, restaurants, excursions, bien-être et séjours sur mesure. Demande sur WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Diarima Prestige | Conciergerie privée à Marrakech">
+<meta property="og:description" content="Séjours sur mesure, hébergements de standing et expériences exclusives à Marrakech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;500&family=Reem+Kufi:wght@400;500&family=Tajawal:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TravelAgency","name":"Diarima Prestige","description":"Conciergerie privée haut de gamme à Marrakech","telephone":"+212722697874","email":"diarima.prestige@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Marrakech","addressCountry":"MA"},"areaServed":"Marrakech","sameAs":["https://www.instagram.com/diarimaprestige/"]}
+</script>
+<style>
+/* MAQUETTE 2 « Nuit dorée » : noir profond et beige, mise en page éditoriale, grandes images */
+:root{
+  --noir:#111010; --noir2:#1B1A18; --beige:#E9DFD0; --creme:#F5EFE6; --or:#B8975E; --or2:#D4B77F;
+  --gris:#8F877B; --texte:#2B2824;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif; --w:1240px;
+}
+html[dir=rtl]{ --serif:"Reem Kufi",sans-serif; --sans:"Tajawal",system-ui,sans-serif; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--texte);background:var(--creme);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+html[dir=rtl] body{font-size:18px;font-weight:400}
+a{color:inherit}
+.wrap{width:min(var(--w),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;color:var(--noir)}
+h2{font-size:clamp(2rem,4.2vw,3.4rem)}
+em{font-style:italic;color:var(--or)}
+.label{display:inline-flex;align-items:center;gap:14px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--or);font-weight:500}
+.label::before{content:"";width:40px;height:1px;background:currentColor}
+html[dir=rtl] .label{letter-spacing:0;font-size:.95rem}
+section{padding:120px 0}
+.dark{background:var(--noir);color:#C9C0B2}
+.dark h2,.dark h3{color:var(--creme)}
+:focus-visible{outline:2px solid var(--or2);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;font:500 .78rem var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--or);transition:background .3s,color .3s;cursor:pointer}
+html[dir=rtl] .btn{letter-spacing:0;font-size:1rem}
+.btn-gold{background:var(--or);color:var(--noir)}
+.btn-gold:hover{background:var(--or2);border-color:var(--or2)}
+.btn-ghost{color:var(--creme);border-color:rgba(245,239,230,.4)}
+.btn-ghost:hover{border-color:var(--or2);color:var(--or2)}
+.btn svg{width:18px;height:18px}
+
+/* En-tête transparent sur le hero */
+.top{position:absolute;top:0;inset-inline:0;z-index:50;color:var(--creme)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:96px;gap:24px}
+/* LOGO : remplacer ce texte par le logo fourni par la cliente (version claire) */
+.logo{text-decoration:none;font:400 1.35rem var(--serif);letter-spacing:.24em;text-transform:uppercase}
+.logo small{display:block;font:500 .56rem var(--sans);letter-spacing:.6em;color:var(--or2);margin-top:4px}
+.site-nav{display:flex;align-items:center;gap:30px}
+.site-nav a{text-decoration:none;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+html[dir=rtl] .site-nav a{letter-spacing:0;font-size:1rem}
+.site-nav a:not(.btn):hover{color:var(--or2)}
+.site-nav .btn{padding:12px 20px}
+.langs{display:flex;gap:4px}
+.langs button{background:none;border:0;border-bottom:1px solid transparent;color:inherit;padding:4px 6px;font:500 .72rem var(--sans);letter-spacing:.1em;cursor:pointer;opacity:.6}
+.langs button[aria-pressed=true]{opacity:1;border-color:var(--or2);color:var(--or2)}
+.menu-toggle{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;color:var(--creme)}
+.menu-toggle span{display:block;width:26px;height:1px;background:currentColor;margin:7px auto}
+
+/* Photos provisoires : remplacer chaque .ph par <img src="..." alt="..."> */
+.ph{position:relative;background:linear-gradient(150deg,#D9CBB4 0%,#B9A383 100%);display:flex;align-items:flex-end;padding:20px;color:rgba(17,16,16,.6);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;overflow:hidden}
+.ph::after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.35);pointer-events:none}
+.ph.d{background:linear-gradient(150deg,#2E2A25,#191715);color:rgba(245,239,230,.45)}
+.ph.d::after{border-color:rgba(184,151,94,.3)}
+
+/* Hero en deux panneaux */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:100vh;background:var(--noir);padding:0}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:160px max(48px,calc((100vw - var(--w))/2)) 96px;padding-inline-end:64px;color:#C9C0B2}
+.hero h1{color:var(--creme);font-size:clamp(2.6rem,5vw,4.6rem);margin:28px 0 28px;max-width:14ch}
+.hero p.lead{max-width:44ch;font-size:1.08rem}
+.hero .actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:44px}
+.hero .ph{min-height:100%}
+.hero-meta{display:flex;gap:40px;margin-top:72px;padding-top:28px;border-top:1px solid rgba(245,239,230,.12);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);flex-wrap:wrap}
+html[dir=rtl] .hero-meta{letter-spacing:0;font-size:.95rem}
+
+/* La maison */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center}
+.about h2{margin:24px 0 28px}
+.about p+p{margin-top:16px}
+.about-imgs{position:relative;height:620px}
+.about-imgs .ph:first-child{position:absolute;inset:0 18% 12% 0}
+.about-imgs .ph:last-child{position:absolute;inset:48% 0 0 46%;outline:12px solid var(--creme)}
+html[dir=rtl] .about-imgs .ph:first-child{inset:0 0 12% 18%}
+html[dir=rtl] .about-imgs .ph:last-child{inset:48% 46% 0 0}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.pillars div{border-top:1px solid var(--or);padding-top:14px;font-family:var(--serif);font-size:1.15rem;color:var(--noir);line-height:1.3}
+
+/* Prestations */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:48px;flex-wrap:wrap;margin-bottom:64px}
+.svc-head p{max-width:40ch}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 32px}
+.svc .ph{height:320px;margin-bottom:24px}
+.svc .n{font:400 .8rem var(--sans);letter-spacing:.2em;color:var(--or2)}
+.svc h3{font-size:1.6rem;margin:8px 0 10px}
+.svc p{color:#ACA394}
+
+/* Expériences : liste éditoriale */
+.exp .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:96px}
+.exp h2{margin:24px 0 20px}
+.exp-list{list-style:none;border-top:1px solid #D6C9B5}
+.exp-list li{display:flex;justify-content:space-between;align-items:center;padding:26px 4px;border-bottom:1px solid #D6C9B5;font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2.1rem);color:var(--noir);transition:padding .4s,color .3s}
+.exp-list li span{font:500 .75rem var(--sans);letter-spacing:.2em;color:var(--or)}
+.exp-list li:hover{padding-inline-start:16px;color:var(--or)}
+
+/* Galerie : bande horizontale */
+.gallery{background:var(--beige);padding-bottom:96px}
+.gallery .head{margin-bottom:48px}
+.gallery h2{margin-top:20px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,30%);gap:20px;overflow-x:auto;padding:0 max(24px,calc((100vw - var(--w))/2)) 24px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--or) transparent}
+.strip .ph{height:440px;scroll-snap-align:start}
+.strip .ph:nth-child(even){height:360px;align-self:end}
+
+/* Étapes */
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px}
+.step{padding:40px 40px 40px 0;border-top:1px solid rgba(245,239,230,.15)}
+html[dir=rtl] .step{padding:40px 0 40px 40px}
+.step .n{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--or2)}
+.step h3{font-size:1.6rem;margin:16px 0 10px}
+
+/* Formulaire */
+.booking .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:96px;align-items:start}
+.booking h2{margin:24px 0 20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:28px 28px;background:#fff;padding:48px;box-shadow:0 30px 60px -30px rgba(17,16,16,.25)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);font-weight:500}
+html[dir=rtl] label{letter-spacing:0;font-size:.95rem}
+input,select,textarea{font:inherit;font-weight:400;color:var(--noir);background:transparent;border:0;border-bottom:1px solid #D6C9B5;padding:10px 0;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--or)}
+textarea{min-height:100px;resize:vertical}
+form .btn{grid-column:1/-1;justify-content:center}
+.note{grid-column:1/-1;font-size:.88rem;color:var(--gris)}
+.note a{color:var(--or)}
+
+/* Contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center}
+.contact h2{margin:24px 0 20px}
+.c-list a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px 0;border-bottom:1px solid rgba(245,239,230,.14);text-decoration:none;transition:color .3s}
+.c-list a:first-child{border-top:1px solid rgba(245,239,230,.14)}
+.c-list small{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or2)}
+.c-list strong{font:400 1.3rem var(--serif);color:var(--creme);direction:ltr;unicode-bidi:isolate}
+.c-list a:hover strong{color:var(--or2)}
+
+footer{background:#0A0A0A;color:var(--gris);padding:40px 0;font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .logo{color:var(--creme);font-size:1rem}
+footer a{text-decoration:none}footer a:hover{color:var(--or2)}
+
+
+/* Résidence Lutecia */
+.lutecia{display:grid;grid-template-columns:1fr 1fr;padding:0;border-top:1px solid rgba(245,239,230,.08)}
+.lut-img{min-height:760px}
+.lut-body{padding:120px max(48px,calc((100vw - var(--w))/2));padding-inline-start:80px}
+.lut-body h2{margin:24px 0 20px}
+.lut-lead{font-family:var(--serif);font-size:1.3rem;line-height:1.5;color:var(--beige);margin-bottom:16px}
+.lut-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:40px 0 32px}
+.lut-stats div{border-top:1px solid var(--or);padding-top:14px}
+.lut-stats b{display:block;font:400 1.9rem var(--serif);color:var(--or2);white-space:nowrap;line-height:1.1}
+.lut-stats span{font-size:.82rem;color:#ACA394}
+.lut-loc{color:var(--creme);font-weight:500;letter-spacing:.06em}
+.lut-dist{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;margin:6px 0 40px;font-size:.92rem}
+.lut-dist li::before{content:"—";color:var(--or);margin-inline-end:8px}
+.lut-foot{display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.lut-price span{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+html[dir=rtl] .lut-price span{letter-spacing:0;font-size:.9rem}
+.lut-price strong{font:400 2.6rem var(--serif);color:var(--creme);line-height:1}
+@media (max-width:1020px){.lutecia{grid-template-columns:1fr}.lut-img{min-height:56vh}.lut-body{padding:80px 24px}}
+@media (max-width:640px){.lut-stats{grid-template-columns:1fr 1fr;gap:24px 16px}}
+
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph.has-img::after{z-index:1}
+.wa-float{position:fixed;bottom:24px;inset-inline-end:24px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--or);color:var(--noir);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:background .3s}
+.wa-float:hover{background:var(--or2)}
+.wa-float svg{width:26px;height:26px}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+@media (max-width:1020px){
+  .site-nav{position:fixed;inset:0;background:var(--noir);flex-direction:column;justify-content:center;gap:28px;display:none;z-index:-1}
+  .site-nav.open{display:flex}
+  .menu-toggle{display:block;position:relative;z-index:2}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-text{padding:150px 24px 72px}
+  .hero .ph{min-height:56vh}
+  .about .wrap,.exp .wrap,.booking .wrap,.contact .wrap{grid-template-columns:1fr;gap:56px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .strip{grid-auto-columns:minmax(260px,60%)}
+}
+@media (max-width:640px){
+  section{padding:84px 0}
+  .about-imgs{height:440px}
+  .svc-grid,.steps-grid,form,.pillars{grid-template-columns:1fr}
+  .svc .ph{height:260px}
+  form{padding:28px 22px}
+  .step{padding:32px 0!important}
+  .strip{grid-auto-columns:80%}
+  .strip .ph{height:340px}.strip .ph:nth-child(even){height:300px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Diarima Prestige">Diarima<small>PRESTIGE</small></a>
+    <nav class="site-nav" aria-label="Menu">
+      <a href="#maison" data-i18n="nav.about">La maison</a>
+      <a href="#prestations" data-i18n="nav.services">Prestations</a>
+      <a href="#lutecia" data-i18n="nav.villa">Villas</a>
+      <a href="#experiences" data-i18n="nav.experiences">Expériences</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <div class="langs" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">ع</button>
+      </div>
+      <a href="#reservation" class="btn btn-ghost" data-i18n="nav.cta">Demander un devis</a>
+    </nav>
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <span class="label" data-i18n="hero.kicker">Conciergerie privée · Marrakech</span>
+    <h1 data-i18n="hero.title">Votre séjour à Marrakech, pensé dans les moindres détails</h1>
+    <p class="lead" data-i18n="hero.lead"></p>
+    <div class="actions">
+      <a class="btn btn-gold" data-wa target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.2-.2-.5-.4Z"/></svg>
+        <span data-i18n="hero.cta1">Écrire sur WhatsApp</span></a>
+      <a class="btn btn-ghost" href="#prestations" data-i18n="hero.cta2">Découvrir nos prestations</a>
+    </div>
+    <div class="hero-meta"><span data-i18n="about.f1"></span><span data-i18n="about.f2"></span><span data-i18n="about.f3"></span></div>
+  </div>
+  <div class="ph d has-img"><img src="img/lutecia-piscine-2-1600.webp" srcset="img/lutecia-piscine-2-800.webp 800w, img/lutecia-piscine-2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Piscine chauffée de 17 mètres, Résidence Lutecia" loading="eager" fetchpriority="high" decoding="async"></div>
+</section>
+
+<section class="about" id="maison">
+  <div class="wrap">
+    <div class="about-imgs reveal">
+      <div class="ph has-img"><img src="img/lutecia-facade-1600.webp" srcset="img/lutecia-facade-800.webp 800w, img/lutecia-facade-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Façade blanche d'une villa Lutecia" loading="lazy" decoding="async"></div>
+      <div class="ph has-img"><img src="img/lutecia-salon-2-1600.webp" srcset="img/lutecia-salon-2-800.webp 800w, img/lutecia-salon-2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salon et salle à manger d'une villa" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="reveal">
+      <span class="label" data-i18n="nav.about">La maison</span>
+      <h2 data-i18n="about.title"></h2>
+      <p data-i18n="about.p1"></p>
+      <p data-i18n="about.p2"></p>
+      <div class="pillars"><div data-i18n="about.f1"></div><div data-i18n="about.f2"></div><div data-i18n="about.f3"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="prestations">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <div><span class="label" data-i18n="nav.services">Prestations</span><h2 style="margin-top:20px" data-i18n="services.title"></h2></div>
+      <p data-i18n="services.lead"></p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal"><div class="ph d has-img"><img src="img/lutecia-chambre-2-1600.webp" srcset="img/lutecia-chambre-2-800.webp 800w, img/lutecia-chambre-2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Suite aux tons verts" loading="lazy" decoding="async"></div><span class="n">01</span><h3 data-i18n="s1.t"></h3><p data-i18n="s1.d"></p></article>
+      <article class="svc reveal"><div class="ph d"><span data-i18n="photo"></span></div><span class="n">02</span><h3 data-i18n="s2.t"></h3><p data-i18n="s2.d"></p></article>
+      <article class="svc reveal"><div class="ph d"><span data-i18n="photo"></span></div><span class="n">03</span><h3 data-i18n="s3.t"></h3><p data-i18n="s3.d"></p></article>
+      <article class="svc reveal"><div class="ph d"><span data-i18n="photo"></span></div><span class="n">04</span><h3 data-i18n="s4.t"></h3><p data-i18n="s4.d"></p></article>
+      <article class="svc reveal"><div class="ph d"><span data-i18n="photo"></span></div><span class="n">05</span><h3 data-i18n="s5.t"></h3><p data-i18n="s5.d"></p></article>
+      <article class="svc reveal"><div class="ph d has-img"><img src="img/lutecia-salon-3-1600.webp" srcset="img/lutecia-salon-3-800.webp 800w, img/lutecia-salon-3-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salon ouvert sur le jardin" loading="lazy" decoding="async"></div><span class="n">06</span><h3 data-i18n="s6.t"></h3><p data-i18n="s6.d"></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="lutecia dark" id="lutecia">
+  <!-- Photo Lutecia : remplacer .ph par <img src="img/lutecia-1.webp" alt="..."> -->
+  <div class="ph d lut-img has-img"><img src="img/lutecia-piscine-3-1600.webp" srcset="img/lutecia-piscine-3-800.webp 800w, img/lutecia-piscine-3-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Villa et piscine au soleil, Résidence Lutecia" loading="lazy" decoding="async"></div>
+  <div class="lut-body reveal">
+    <span class="label" data-i18n="lut.kicker"></span>
+    <h2 data-i18n="lut.title"></h2>
+    <p class="lut-lead" data-i18n="lut.lead"></p>
+    <p data-i18n="lut.p"></p>
+    <div class="lut-stats">
+          <div><b>6</b><span data-i18n="lut.s1"></span></div>
+          <div><b>3–4</b><span data-i18n="lut.s2"></span></div>
+          <div><b>1&nbsp;000&nbsp;m²</b><span data-i18n="lut.s3"></span></div>
+          <div><b>17&nbsp;m</b><span data-i18n="lut.s4"></span></div>
+        </div>
+    <p class="lut-loc"><span data-i18n="lut.loc"></span></p>
+        <ul class="lut-dist"><li data-i18n="lut.d1"></li><li data-i18n="lut.d2"></li><li data-i18n="lut.d3"></li></ul>
+    <div class="lut-foot">
+      <div class="lut-price"><span data-i18n="lut.from"></span><strong>400&nbsp;€</strong></div>
+      <a class="btn btn-gold" href="#reservation" data-pick="lutecia" data-i18n="lut.cta"></a>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="experiences">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label" data-i18n="nav.experiences">Expériences</span>
+      <h2 data-i18n="exp.title"></h2>
+      <p data-i18n="exp.lead"></p>
+    </div>
+    <ul class="exp-list reveal">
+      <li><b style="font-weight:400" data-i18n="e1"></b><span>01</span></li>
+      <li><b style="font-weight:400" data-i18n="e2"></b><span>02</span></li>
+      <li><b style="font-weight:400" data-i18n="e3"></b><span>03</span></li>
+      <li><b style="font-weight:400" data-i18n="e4"></b><span>04</span></li>
+      <li><b style="font-weight:400" data-i18n="e5"></b><span>05</span></li>
+      <li><b style="font-weight:400" data-i18n="e6"></b><span>06</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="gallery" id="galerie">
+  <div class="wrap head reveal">
+    <span class="label" data-i18n="nav.gallery">Galerie</span>
+    <h2 data-i18n="gallery.lead"></h2>
+  </div>
+  <div class="strip" tabindex="0" aria-label="Galerie">
+    <div class="ph has-img"><img src="img/lutecia-piscine-4-1600.webp" srcset="img/lutecia-piscine-4-800.webp 800w, img/lutecia-piscine-4-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Vue d'ensemble d'une villa et de son jardin" loading="lazy" decoding="async"></div><div class="ph has-img"><img src="img/lutecia-chambre-4-1600.webp" srcset="img/lutecia-chambre-4-800.webp 800w, img/lutecia-chambre-4-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Suite ouverte sur la terrasse" loading="lazy" decoding="async"></div>
+    <div class="ph has-img"><img src="img/lutecia-patio-1600.webp" srcset="img/lutecia-patio-800.webp 800w, img/lutecia-patio-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Patio intérieur planté de cactus" loading="lazy" decoding="async"></div><div class="ph has-img"><img src="img/lutecia-chambre-3-1600.webp" srcset="img/lutecia-chambre-3-800.webp 800w, img/lutecia-chambre-3-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Suite au papier peint graphique" loading="lazy" decoding="async"></div>
+    <div class="ph has-img"><img src="img/lutecia-cuisine-2-1600.webp" srcset="img/lutecia-cuisine-2-800.webp 800w, img/lutecia-cuisine-2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Cuisine et coin repas" loading="lazy" decoding="async"></div><div class="ph has-img"><img src="img/lutecia-salle-a-manger-1600.webp" srcset="img/lutecia-salle-a-manger-800.webp 800w, img/lutecia-salle-a-manger-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 50vw" alt="Salle à manger d'une villa" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <span class="label" data-i18n="steps.title"></span>
+    <div class="steps-grid">
+      <div class="step reveal"><span class="n">01</span><h3 data-i18n="st1.t"></h3><p data-i18n="st1.d"></p></div>
+      <div class="step reveal"><span class="n">02</span><h3 data-i18n="st2.t"></h3><p data-i18n="st2.d"></p></div>
+      <div class="step reveal"><span class="n">03</span><h3 data-i18n="st3.t"></h3><p data-i18n="st3.d"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="reservation">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label" data-i18n="nav.cta">Demander un devis</span>
+      <h2 data-i18n="form.title"></h2>
+      <p data-i18n="form.lead"></p>
+    </div>
+    <form id="demande" class="reveal" novalidate>
+      <div class="field"><label for="nom" data-i18n="form.name"></label><input id="nom" name="nom" required autocomplete="name"></div>
+      <div class="field"><label for="tel" data-i18n="form.phone"></label><input id="tel" name="tel" type="tel" required autocomplete="tel"></div>
+      <div class="field"><label for="arrivee" data-i18n="form.arrival"></label><input id="arrivee" name="arrivee" type="date"></div>
+      <div class="field"><label for="depart" data-i18n="form.departure"></label><input id="depart" name="depart" type="date"></div>
+      <div class="field"><label for="personnes" data-i18n="form.guests"></label><input id="personnes" name="personnes" type="number" min="1" inputmode="numeric"></div>
+      <div class="field"><label for="service" data-i18n="form.service"></label>
+        <select id="service" name="service">
+          <option data-i18n="form.opt.stay"></option><option value="lutecia" data-i18n="form.opt.lut"></option><option data-i18n="form.opt.home"></option><option data-i18n="form.opt.car"></option>
+          <option data-i18n="form.opt.food"></option><option data-i18n="form.opt.act"></option><option data-i18n="form.opt.spa"></option><option data-i18n="form.opt.other"></option>
+        </select></div>
+      <div class="field full"><label for="message" data-i18n="form.message"></label><textarea id="message" name="message" data-i18n-ph="form.placeholder"></textarea></div>
+      <button class="btn btn-gold" type="submit" data-i18n="form.submit">Envoyer ma demande sur WhatsApp</button>
+      <p class="note"><a data-mail data-i18n="form.note"></a></p>
+    </form>
+  </div>
+</section>
+
+<section class="contact dark" id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label" data-i18n="contact.city">Marrakech, Maroc</span>
+      <h2 data-i18n="contact.title"></h2>
+      <p data-i18n="contact.lead"></p>
+    </div>
+    <div class="c-list reveal">
+      <a data-wa target="_blank" rel="noopener"><small data-i18n="contact.wa"></small><strong>+212 722 697 874</strong></a>
+      <a data-mail><small data-i18n="contact.mail"></small><strong>diarima.prestige@gmail.com</strong></a>
+      <a data-ig target="_blank" rel="noopener"><small data-i18n="contact.ig"></small><strong>@diarimaprestige</strong></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">Diarima Prestige</span>
+    <span>© <span id="year"></span> Diarima Prestige. <span data-i18n="footer.rights"></span> · <a href="#" data-i18n="footer.legal">Mentions légales</a></span>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa target="_blank" rel="noopener" data-i18n-aria="float.wa" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.2-.2-.5-.4Z"/></svg>
+</a>
+
+<script>
+/*I18N*/
+</script>
+</body>
+</html>
