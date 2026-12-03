@@ -126,12 +126,18 @@ h3 { font-weight: 600; }
 .s-w { font: 600 12px var(--font-body); fill: var(--color-accent-ink); }
 .s-g { font: 600 12px var(--font-body); fill: var(--color-vert-ink); }
 .s-dash { fill: none; stroke: var(--color-vert); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.specs-t { font-size: var(--text-md); font-family: var(--font-body); letter-spacing: 0; margin-bottom: var(--space-xs); }
+.protos { list-style: none; padding: 0; margin: 0 0 var(--space-lg); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-xs); }
+.protos li { background: var(--color-paper); border: 1px solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-md); display: grid; grid-template-rows: 44px auto; gap: var(--space-sm); }
+.protos img { max-height: 40px; max-width: 100%; width: auto; align-self: center; object-fit: contain; }
+.protos .sans-logo { align-self: center; font-family: var(--font-display); font-weight: 600; font-size: var(--text-xl); color: var(--color-lavande); }
+.protos p { font-size: var(--text-sm); color: var(--color-muted); }
+.protos b { display: block; color: var(--color-ink); }
 .specs table { width: 100%; border-collapse: collapse; }
 .specs caption { text-align: left; font-weight: 600; color: var(--color-ink); padding-bottom: var(--space-xs); }
 .specs th, .specs td { text-align: left; padding: var(--space-xs) 0; border-bottom: 1px solid var(--color-rule); font-size: var(--text-sm); vertical-align: top; }
 .specs th { font-weight: 500; color: var(--color-ink); width: 42%; }
 .specs td { color: var(--color-muted); }
-.specs table + table { margin-top: var(--space-lg); }
 .cle { margin-top: var(--space-lg); padding: var(--space-lg); background: var(--color-paper); border: 1px solid var(--color-rule); border-radius: var(--radius-card); font-size: var(--text-sm); }
 .cle strong { display: block; font-size: var(--text-md); color: var(--color-ink); margin-bottom: var(--space-2xs); }
 .partenaires, .clients { margin-top: var(--space-2xl); }
@@ -142,8 +148,7 @@ b, strong { font-weight: 600; }
 /* Murs de logos */
 .logos { list-style: none; padding: 0; margin: var(--space-lg) 0 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: 1px solid var(--color-rule); border-left: 1px solid var(--color-rule); }
 .logos li { display: grid; place-items: center; height: 104px; padding: var(--space-md); border-right: 1px solid var(--color-rule); border-bottom: 1px solid var(--color-rule); background: var(--color-paper); }
-.logos img { max-height: 48px; max-width: 100%; width: auto; object-fit: contain; filter: grayscale(1); opacity: 0.85; transition: filter var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out); }
-.logos li:hover img { filter: none; opacity: 1; }
+.logos img { max-height: 48px; max-width: 100%; width: auto; object-fit: contain; }
 .logos img.carre { max-height: 72px; }
 .logos.compact img.carre { max-height: 56px; }
 .logos.compact { grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -435,14 +440,15 @@ footer .bas { grid-column: 1 / -1; display: flex; justify-content: space-between
         <figcaption>Architecture type d’une rénovation GTB en site occupé.</figcaption>
       </figure>
       <div class="specs">
-        <table>
-          <caption>Protocoles</caption>
-          <tr><th scope="row">BACnet/IP</th><td>IP et fibre optique</td></tr>
-          <tr><th scope="row">LonWorks</th><td>réseaux LON existants</td></tr>
-          <tr><th scope="row">Modbus, M-Bus</th><td>comptage, groupes de production</td></tr>
-          <tr><th scope="row">DALI</th><td>éclairage</td></tr>
-          <tr><th scope="row">C-Bus, N2</th><td>automates d’ancienne génération</td></tr>
-        </table>
+        <h3 class="specs-t">Protocoles</h3>
+        <ul class="protos">
+          <li><img src="img/protocoles/bacnet.png" alt="BACnet" width="299" height="58" loading="lazy"><p><b>BACnet/IP</b>IP et fibre optique</p></li>
+          <li><img src="img/protocoles/lonmark.png" alt="LonMark" width="318" height="120" loading="lazy"><p><b>LonWorks</b>réseaux LON existants</p></li>
+          <li><img src="img/protocoles/modbus.png" alt="Modbus" width="354" height="120" loading="lazy"><p><b>Modbus</b>comptage, groupes de production</p></li>
+          <li><img src="img/protocoles/dali.png" alt="DALI Alliance" width="531" height="100" loading="lazy"><p><b>DALI</b>éclairage</p></li>
+          <li><span class="sans-logo">M-Bus</span><p>compteurs d’énergie</p></li>
+          <li><span class="sans-logo">C-Bus, N2</span><p>automates d’ancienne génération</p></li>
+        </ul>
         <table>
           <caption>Systèmes</caption>
           <tr><th scope="row">Supervisions</th><td>PcVue, Panorama, Metasys, Niagara, EC-Net</td></tr>
@@ -497,7 +503,7 @@ footer .bas { grid-column: 1 / -1; display: flex; justify-content: space-between
       <h2 id="societe-t">Indépendant et engagé pour les protocoles ouverts</h2>
       <p class="intro">ATEMIA SAS ne dépend d’aucun constructeur. Notre équipe réunit deux compétences : la connaissance terrain des équipements du bâtiment et la maîtrise des supervisions et des réseaux de communication.</p>
       <ul class="adh">
-        <li><img src="img/logos/lonmark.png" alt="LonMark" loading="lazy"><p><b>LonMark France</b>Membre, pour la promotion de la technologie LON.</p></li>
+        <li><img src="img/protocoles/lonmark.png" alt="LonMark" loading="lazy"><p><b>LonMark France</b>Membre, pour la promotion de la technologie LON.</p></li>
         <li><img src="img/logos/bacnet-france.png" alt="Association BACnet France" loading="lazy"><p><b>BACnet France</b>Membre, pour des protocoles standardisés et interopérables.</p></li>
         <li><img src="img/logos/sigtb.png" alt="SIGTB, syndicat des intégrateurs" loading="lazy"><p><b>SIGTB</b>Membre du syndicat des intégrateurs GTB indépendants et multimarques.</p></li>
       </ul>
