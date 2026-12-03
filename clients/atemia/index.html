@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATEMIA | Intégrateur GTB / GTC à Paris depuis 2001</title>
+<meta name="description" content="ATEMIA, intégrateur GTB / GTC indépendant à Paris depuis 2001 : automatisme, régulation CVC, supervision multimarque, rénovation en site occupé, maintenance et conformité décret BACS.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ATEMIA","description":"Intégrateur GTB / GTC : automatisme, régulation, supervision","foundingDate":"2001","telephone":"+33145630781","email":"commercial@atemia.com","address":{"@type":"PostalAddress","streetAddress":"66 avenue des Champs-Élysées","postalCode":"75008","addressLocality":"Paris","addressCountry":"FR"},"areaServed":"Île-de-France","sameAs":["https://www.linkedin.com/company/atemia-integration/"]}
+</script>
+<style>
+/* ATEMIA — maquette de refonte. Charte tirée du logo :
+   bleu #005395 · bleu lavande #5A75AD · vert #71BF44 */
+:root{
+  --bleu:#005395; --bleu-f:#003C6E; --nuit:#0A2139; --lavande:#5A75AD;
+  --vert:#71BF44; --vert-t:#3D7A1E;            /* vert lisible sur blanc */
+  --encre:#16212E; --gris:#56616F; --ligne:#D8DFE8; --fond:#F3F5F8; --blanc:#fff;
+  --sans:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --w:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font:400 17px/1.65 var(--sans);color:var(--encre);background:var(--blanc);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:var(--bleu)}
+:focus-visible{outline:2px solid var(--vert);outline-offset:3px}
+.wrap{width:min(var(--w),100% - 48px);margin-inline:auto}
+h1,h2,h3{color:var(--nuit);line-height:1.15;letter-spacing:-.015em}
+h1{font-size:clamp(2.3rem,5vw,3.9rem);font-weight:600}
+h2{font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:600;max-width:22ch}
+h3{font-size:1.15rem;font-weight:600}
+p+p{margin-top:1em}
+section{padding:104px 0}
+.idx{font:500 .78rem var(--mono);color:var(--lavande);letter-spacing:.04em;display:flex;gap:12px;align-items:center;margin-bottom:20px}
+.idx::before{content:"";width:28px;height:2px;background:var(--vert)}
+.lead{font-size:1.12rem;color:var(--gris);max-width:60ch;margin-top:20px}
+.mono{font-family:var(--mono)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:4px;font:600 .95rem var(--sans);text-decoration:none;border:1.5px solid transparent;transition:background .2s,border-color .2s,color .2s}
+.btn-p{background:var(--bleu);color:#fff}
+.btn-p:hover{background:var(--bleu-f)}
+.btn-s{border-color:var(--ligne);color:var(--nuit)}
+.btn-s:hover{border-color:var(--bleu);color:var(--bleu)}
+.btn .fl{transition:transform .2s}
+.btn:hover .fl{transform:translateX(3px)}
+
+/* En-tête */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--ligne);backdrop-filter:saturate(1.4) blur(6px)}
+.top .wrap{display:flex;align-items:center;height:76px;gap:32px}
+.top .logo img{height:40px;width:auto}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{color:var(--encre);text-decoration:none;font-size:.93rem;font-weight:500}
+.nav a:hover{color:var(--bleu)}
+.top .tel{font:500 .9rem var(--mono);color:var(--nuit);text-decoration:none;white-space:nowrap}
+.top .btn{padding:10px 16px;font-size:.9rem}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--ligne);border-radius:4px;padding:9px 12px;font:600 .85rem var(--sans);color:var(--nuit);cursor:pointer}
+
+/* Hero */
+.hero{padding:88px 0 0}
+.hero-g{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.hero .sur{font:500 .82rem var(--mono);color:var(--gris);margin-bottom:22px}
+.hero .sur b{color:var(--vert-t);font-weight:500}
+.hero h1 span{color:var(--bleu)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.schema{border:1px solid var(--ligne);border-radius:6px;background:
+  linear-gradient(var(--fond) 1px,transparent 1px) 0 0/24px 24px,
+  linear-gradient(90deg,var(--fond) 1px,transparent 1px) 0 0/24px 24px,#fff;padding:8px}
+.schema figcaption{font:400 .75rem var(--mono);color:var(--gris);padding:8px 10px 4px;border-top:1px solid var(--ligne);margin-top:6px}
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);margin-top:88px;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne)}
+.chiffres div{padding:28px 24px 26px;border-left:1px solid var(--ligne)}
+.chiffres div:first-child{border-left:0;padding-left:0}
+.chiffres strong{display:block;font:600 2.3rem/1 var(--sans);color:var(--nuit);letter-spacing:-.02em}
+.chiffres span{display:block;margin-top:10px;color:var(--gris);font-size:.93rem}
+
+/* Services : liste numérotée */
+.split{display:grid;grid-template-columns:1fr 1.35fr;gap:72px;align-items:start}
+.split > :first-child{position:sticky;top:120px}
+.liste{list-style:none;border-top:1px solid var(--ligne)}
+.liste li{display:grid;grid-template-columns:56px 1fr;gap:8px 16px;padding:26px 0;border-bottom:1px solid var(--ligne)}
+.liste .n{font:500 .85rem var(--mono);color:var(--lavande);padding-top:3px}
+.liste p{color:var(--gris);grid-column:2}
+
+/* Exploitation (fond bleu) */
+.exploit{background:var(--bleu);color:#DCE7F3}
+.exploit h2,.exploit h3{color:#fff}
+.exploit .idx{color:#B9C9E6}
+.exploit .lead{color:#C9D8EA}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid rgba(255,255,255,.25)}
+.trois > div{padding:30px 32px 6px 0}
+.trois > div + div{padding-left:32px;border-left:1px solid rgba(255,255,255,.25)}
+.trois .k{font:500 .8rem var(--mono);color:var(--vert);display:block;margin-bottom:14px}
+.trois p{margin-top:10px;font-size:.98rem}
+
+/* Domaines techniques */
+.dom{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;margin-top:56px}
+.dom dl{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px}
+.dom dt{font-weight:600;color:var(--nuit);padding-top:14px;border-top:2px solid var(--nuit)}
+.dom dd{color:var(--gris);font-size:.96rem;margin-top:8px}
+.fiche{background:var(--fond);border-radius:6px;padding:30px 32px}
+.fiche h3{font-size:.8rem;font-family:var(--mono);font-weight:500;color:var(--gris);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.fiche h3:not(:first-child){margin-top:28px}
+.fiche table{width:100%;border-collapse:collapse;font:400 .92rem var(--mono)}
+.fiche td{padding:8px 0;border-bottom:1px solid var(--ligne)}
+.fiche td:last-child{text-align:right;color:var(--gris);font-size:.8rem}
+.fiche p{font-size:.95rem;color:var(--encre)}
+
+/* Clé en main */
+.cle{margin-top:72px;display:grid;grid-template-columns:auto 1fr 1fr 1fr;border:1px solid var(--ligne);border-radius:6px;overflow:hidden}
+.cle > div{padding:28px}
+.cle > div + div{border-left:1px solid var(--ligne)}
+.cle .t{background:var(--nuit);color:#fff;max-width:280px}
+.cle .t h3{color:#fff;font-size:1.25rem}
+.cle .t p{color:#B8C6D8;font-size:.93rem;margin-top:10px}
+.cle h4{font-size:1rem;color:var(--nuit);margin-bottom:8px}
+.cle p{font-size:.94rem;color:var(--gris)}
+
+/* Réalisations */
+.real{background:var(--fond)}
+.projets{margin-top:48px;border-top:2px solid var(--nuit)}
+.projets details{border-bottom:1px solid var(--ligne);background:var(--fond)}
+.projets details[open]{background:#fff}
+.projets summary{display:grid;grid-template-columns:130px 1.4fr 1fr 28px;gap:24px;align-items:baseline;padding:22px 12px;cursor:pointer;list-style:none}
+.projets summary::-webkit-details-marker{display:none}
+.projets summary:hover .nom{color:var(--bleu)}
+.projets .surf{font:500 1rem var(--mono);color:var(--nuit)}
+.projets .nom{font-weight:600;color:var(--nuit);font-size:1.08rem;transition:color .15s}
+.projets .lieu{display:block;font-weight:400;color:var(--gris);font-size:.9rem;margin-top:2px}
+.projets .quoi{color:var(--gris);font-size:.95rem}
+.projets .plus{font:500 1.2rem var(--mono);color:var(--lavande);text-align:right;transition:transform .2s}
+.projets details[open] .plus{transform:rotate(45deg)}
+.projets .corps{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:0 12px 28px}
+.projets .corps > div{grid-column:2;max-width:78ch;color:var(--encre);font-size:.98rem}
+.techno{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font:400 .82rem var(--mono);color:var(--lavande)}
+.projets-note{margin-top:20px;font-size:.9rem;color:var(--gris)}
+
+/* Méthode */
+.etapes{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);margin-top:56px;counter-reset:e}
+.etapes li{padding:0 22px 0 0;position:relative}
+.etapes li::before{counter-increment:e;content:"0" counter(e);display:block;font:500 .85rem var(--mono);color:var(--bleu);padding-bottom:14px;margin-bottom:18px;border-bottom:2px solid var(--ligne)}
+.etapes li:first-child::before{border-color:var(--vert)}
+.etapes p{color:var(--gris);font-size:.95rem;margin-top:8px}
+
+/* BACS */
+.bacs{background:var(--nuit);color:#C4D2E3}
+.bacs h2{color:#fff}
+.bacs .idx{color:#93A9CC}
+.bacs .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:center}
+.bacs p{max-width:58ch}
+.bacs .btn-p{background:var(--vert);color:var(--nuit);margin-top:32px}
+.bacs .btn-p:hover{background:#8BD162}
+.frise{border-left:2px solid rgba(255,255,255,.18);padding-left:32px}
+.frise div{position:relative;padding:6px 0 30px}
+.frise div::before{content:"";position:absolute;left:-39px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--nuit);border:2px solid var(--vert)}
+.frise div:last-child{padding-bottom:0}
+.frise div:last-child::before{border-color:#93A9CC}
+.frise strong{font:500 2rem/1 var(--mono);color:#fff;display:block}
+.frise span{display:block;margin-top:8px}
+.frise small{display:block;color:#8A9DB6;font-size:.85rem;margin-top:4px}
+
+/* Énergie & adhésions */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.duo > div{border-top:2px solid var(--nuit);padding-top:28px}
+.duo p{color:var(--gris);margin-top:14px}
+.adh{list-style:none;margin-top:18px}
+.adh li{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--ligne);font-size:.95rem;color:var(--gris)}
+.adh b{color:var(--nuit);font-weight:600}
+.lien{display:inline-block;margin-top:18px;font-weight:600;text-decoration:none}
+.lien:hover{text-decoration:underline}
+
+/* Références */
+.refs{padding-top:0}
+.noms{display:grid;grid-template-columns:repeat(6,1fr);margin-top:40px;border-top:1px solid var(--ligne);border-left:1px solid var(--ligne)}
+.noms span{padding:22px 14px;border-right:1px solid var(--ligne);border-bottom:1px solid var(--ligne);text-align:center;font-weight:500;color:var(--nuit);font-size:.95rem}
+.part{margin-top:28px;font-size:.95rem;color:var(--gris)}
+.part b{color:var(--nuit);font-weight:600}
+
+/* Carrières */
+.car{background:var(--fond)}
+.car .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.car ul{list-style:none}
+.car li{padding:18px 0;border-bottom:1px solid var(--ligne)}
+.car li:first-child{border-top:1px solid var(--ligne)}
+.car li p{color:var(--gris);font-size:.95rem;margin-top:4px}
+
+/* Contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:72px}
+.coord{margin-top:36px;font-size:1rem}
+.coord div{display:grid;grid-template-columns:110px 1fr;padding:14px 0;border-bottom:1px solid var(--ligne)}
+.coord dt{font:500 .8rem var(--mono);color:var(--gris);padding-top:3px}
+.coord a{text-decoration:none;font-weight:500}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-size:.88rem;font-weight:600;color:var(--nuit);margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;font:400 1rem var(--sans);color:var(--encre);border:1px solid #BFC9D6;border-radius:4px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--bleu);box-shadow:0 0 0 3px rgba(0,83,149,.15)}
+textarea{min-height:140px;resize:vertical}
+.full{grid-column:1/-1}
+form .note{font-size:.82rem;color:var(--gris)}
+
+/* Pied de page */
+footer{background:var(--nuit);color:#9FB0C6;padding:64px 0 32px;font-size:.93rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
+footer img{height:44px;width:auto}
+footer h4{color:#fff;font-size:.8rem;font-family:var(--mono);font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin-bottom:14px}
+footer a{color:#D3DEEB;text-decoration:none}
+footer a:hover{color:#fff}
+footer li{list-style:none;padding:3px 0}
+footer .bas{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:20px;display:flex;justify-content:space-between;gap:16px;font-size:.84rem}
+
+/* Apparition au défilement (discrète) */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+/* Responsive */
+@media (max-width:1080px){
+  .nav{display:none}.top .tel{display:none}
+  .burger{display:block}.top .btn{display:none}
+  .nav.ouvert{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#fff;padding:12px 24px 24px;border-bottom:1px solid var(--ligne);gap:0}
+  .nav.ouvert a{padding:12px 0;border-bottom:1px solid var(--ligne)}
+  .cle{grid-template-columns:1fr 1fr}.cle .t{grid-column:1/-1;max-width:none}
+  .cle > div:nth-child(3){border-left:1px solid var(--ligne)}
+  .cle > div:nth-child(2),.cle > div:nth-child(4){border-left:0}
+  .cle > div:nth-child(n+2){border-top:1px solid var(--ligne)}
+  .etapes{grid-template-columns:repeat(3,1fr);row-gap:36px}
+  .noms{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:860px){
+  section{padding:76px 0}
+  .hero{padding-top:52px}
+  .hero-g,.split,.dom,.bacs .wrap,.duo,.car .wrap,.contact .wrap,footer .wrap{grid-template-columns:1fr;gap:44px}
+  .split > :first-child{position:static}
+  .chiffres{grid-template-columns:1fr 1fr;margin-top:56px}
+  .chiffres div:nth-child(3){border-left:0;padding-left:0}
+  .chiffres div:nth-child(n+3){border-top:1px solid var(--ligne)}
+  .chiffres div{padding-left:20px}
+  .trois{grid-template-columns:1fr}
+  .trois > div + div{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.25)}
+  .projets summary{grid-template-columns:1fr 28px;gap:4px 12px}
+  .projets .surf{grid-column:1}
+  .projets .nom{grid-column:1}
+  .projets .quoi{grid-column:1}
+  .projets .plus{grid-column:2;grid-row:1/4;align-self:center}
+  .projets .corps{grid-template-columns:1fr}
+  .projets .corps > div{grid-column:1}
+  .noms{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .dom dl{grid-template-columns:1fr}
+  .cle{grid-template-columns:1fr}
+  .cle > div + div,.cle > div:nth-child(3){border-left:0}
+  .etapes{grid-template-columns:1fr 1fr}
+  .noms{grid-template-columns:1fr 1fr}
+  form{grid-template-columns:1fr}
+  .adh li{grid-template-columns:1fr;gap:2px}
+  footer .bas{flex-direction:column}
+  .chiffres strong{font-size:1.9rem}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="ATEMIA, accueil"><img src="img/atemia-logo.png" alt="ATEMIA" width="520" height="196"></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#domaines">Domaines</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#methode">Méthode</a>
+      <a href="#bacs">Décret BACS</a>
+      <a href="#carrieres">Carrières</a>
+    </nav>
+    <a class="tel" href="tel:+33145630781">01 45 63 07 81</a>
+    <a class="btn btn-p" href="#contact">Nous contacter</a>
+    <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <p class="sur"><b>●</b> GTB · GTC · Automatisme · Régulation · Supervision</p>
+      <h1>Intégrateur GTB&nbsp;/&nbsp;GTC indépendant, <span>à Paris depuis 2001.</span></h1>
+      <p class="lead">Nous posons, raccordons, programmons et supervisons les équipements techniques des bâtiments tertiaires, logistiques et industriels. En neuf comme en rénovation, sur des installations multimarques et multiprotocoles.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#contact">Étudier votre projet <span class="fl" aria-hidden="true">→</span></a>
+        <a class="btn btn-s" href="#realisations">Voir les réalisations</a>
+      </div>
+    </div>
+
+    <figure class="schema">
+      <svg viewBox="0 0 560 420" role="img" aria-labelledby="schema-t">
+        <title id="schema-t">Architecture type d'une GTB : supervision, réseau BACnet/IP sur fibre, automates et équipements terminaux</title>
+        <style>
+          .l{fill:none;stroke:#5A75AD;stroke-width:1.5}
+          .b{fill:#fff;stroke:#0A2139;stroke-width:1.5}
+          .tx{font:500 12px 'IBM Plex Mono',monospace;fill:#0A2139}
+          .ts{font:400 10.5px 'IBM Plex Mono',monospace;fill:#56616F}
+          .tw{font:500 11px 'IBM Plex Mono',monospace;fill:#fff}
+        </style>
+        <!-- Supervision -->
+        <rect x="170" y="22" width="220" height="74" rx="4" class="b"/>
+        <rect x="186" y="36" width="64" height="44" rx="2" fill="#005395"/>
+        <polyline points="192,70 204,58 214,64 226,48 244,56" fill="none" stroke="#71BF44" stroke-width="2"/>
+        <text x="262" y="52" class="tx">SUPERVISION</text>
+        <text x="262" y="68" class="ts">PcVue · Metasys</text>
+        <text x="262" y="82" class="ts">Niagara · EC-Net</text>
+        <line x1="280" y1="96" x2="280" y2="146" class="l"/>
+        <!-- Bus -->
+        <rect x="30" y="146" width="500" height="26" rx="3" fill="#005395"/>
+        <text x="44" y="163" class="tw">BACnet/IP</text>
+        <text x="516" y="163" class="tw" text-anchor="end">FIBRE OPTIQUE · SWITCHS D'ÉTAGE</text>
+        <!-- Automates -->
+        <g>
+          <line x1="100" y1="172" x2="100" y2="214" class="l"/>
+          <line x1="280" y1="172" x2="280" y2="214" class="l"/>
+          <line x1="460" y1="172" x2="460" y2="214" class="l"/>
+          <rect x="36" y="214" width="128" height="58" rx="4" class="b"/>
+          <rect x="216" y="214" width="128" height="58" rx="4" class="b"/>
+          <rect x="396" y="214" width="128" height="58" rx="4" class="b"/>
+          <circle cx="150" cy="228" r="4" fill="#71BF44"/><circle cx="330" cy="228" r="4" fill="#71BF44"/><circle cx="510" cy="228" r="4" fill="#71BF44"/>
+          <text x="50" y="238" class="tx">PRODUCTION</text><text x="50" y="256" class="ts">chaud · froid</text>
+          <text x="230" y="238" class="tx">CTA</text><text x="230" y="256" class="ts">traitement d'air</text>
+          <text x="410" y="238" class="tx">PLATEAUX</text><text x="410" y="256" class="ts">ECLYPSE · ZONES</text>
+        </g>
+        <!-- Terminaux -->
+        <g>
+          <line x1="100" y1="272" x2="100" y2="320" class="l" stroke-dasharray="4 4"/>
+          <line x1="280" y1="272" x2="280" y2="320" class="l" stroke-dasharray="4 4"/>
+          <path d="M460 272 V300 M400 300 H520 M400 300 V320 M460 300 V320 M520 300 V320" class="l" stroke-dasharray="4 4"/>
+          <text x="100" y="340" class="ts" text-anchor="middle">PAC · groupes</text>
+          <text x="100" y="355" class="ts" text-anchor="middle">Modbus · M-Bus</text>
+          <text x="280" y="340" class="ts" text-anchor="middle">registres · sondes</text>
+          <text x="280" y="355" class="ts" text-anchor="middle">variateurs</text>
+          <text x="400" y="340" class="ts" text-anchor="middle">VCV</text>
+          <text x="460" y="340" class="ts" text-anchor="middle">DALI</text>
+          <text x="520" y="340" class="ts" text-anchor="middle">stores</text>
+          <text x="460" y="355" class="ts" text-anchor="middle">multicapteurs</text>
+        </g>
+        <!-- Comptage -->
+        <rect x="30" y="378" width="500" height="26" rx="3" fill="none" stroke="#71BF44" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <text x="44" y="395" class="tx" fill="#3D7A1E">COMPTAGE ÉNERGIE</text>
+        <text x="516" y="395" class="ts" text-anchor="end">remontée dans AREE (Inneasoft)</text>
+      </svg>
+      <figcaption>Architecture type d'une rénovation GTB en site occupé</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap chiffres">
+    <div><strong>2001</strong><span>année de création</span></div>
+    <div><strong>680</strong><span>immeubles équipés</span></div>
+    <div><strong>410</strong><span>clients accompagnés</span></div>
+    <div><strong>&lt;&nbsp;8&nbsp;h</strong><span>délai d'intervention (heures ouvrées)</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap split">
+    <div class="rv">
+      <p class="idx">01 — Services</p>
+      <h2>Du premier audit à la maintenance du site.</h2>
+      <p class="lead">Maîtres d'ouvrage, exploitants, bureaux d'études, entreprises de travaux : nous intervenons à chaque étape de la vie technique d'un bâtiment.</p>
+    </div>
+    <ol class="liste rv">
+      <li><span class="n">01</span><h3>Projets neufs</h3><p>Bureaux, sites industriels, commerces, hôpitaux, hôtels. Conception et réalisation de la GTB avec la maîtrise d'œuvre et les autres lots.</p></li>
+      <li><span class="n">02</span><h3>Rénovation</h3><p>Étude de l'existant, puis modernisation par phases pour étaler le budget et garder le bâtiment en service.</p></li>
+      <li><span class="n">03</span><h3>Audit</h3><p>État des lieux des automates, réseaux et supervisions, avec des recommandations chiffrées et priorisées.</p></li>
+      <li><span class="n">04</span><h3>Maintenance</h3><p>Préventive et curative, pour fiabiliser les installations et faire baisser les consommations.</p></li>
+      <li><span class="n">05</span><h3>Support Premium</h3><p>Un interlocuteur dédié pour l'assistance à distance et les interventions urgentes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- EXPLOITATION -->
+<section class="exploit">
+  <div class="wrap">
+    <p class="idx">02 — Exploitation</p>
+    <h2>Quand une installation tombe, on vient vite.</h2>
+    <p class="lead">Nos techniciens sont basés à Paris. L'objectif est simple : que vos équipements soient arrêtés le moins longtemps possible.</p>
+    <div class="trois">
+      <div class="rv"><span class="k">INTERVENTION &lt; 8 H</span><h3>Diagnostic et plan d'action</h3><p>Un technicien sur site sous 8 heures ouvrées, un premier diagnostic, puis un plan d'action pour corriger l'anomalie.</p></div>
+      <div class="rv"><span class="k">TÉLÉ-DÉPANNAGE</span><h3>Un interlocuteur joignable</h3><p>Vous appelez directement un technicien. Une partie des pannes se règle à distance, sans déplacement.</p></div>
+      <div class="rv"><span class="k">RÉNOVATION PROGRESSIVE</span><h3>Un budget étalé sur plusieurs années</h3><p>Bascule par étapes vers du matériel de nouvelle génération, au rythme de votre budget ou de celui de votre client.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOMAINES -->
+<section id="domaines">
+  <div class="wrap">
+    <p class="idx rv">03 — Domaines techniques</p>
+    <h2 class="rv">Multimarque, multiprotocole, et ouvert par principe.</h2>
+    <p class="lead rv">Nous programmons les séquences de fonctionnement, ajustons les paramètres de conduite et optimisons les consommations de fluides et d'énergie, quelle que soit la marque des automates en place.</p>
+
+    <div class="dom">
+      <dl class="rv">
+        <div><dt>Gestion technique du bâtiment</dt><dd>GTB, GTC et GTE : pilotage centralisé des installations techniques.</dd></div>
+        <div><dt>Régulation CVC</dt><dd>Chauffage, ventilation, climatisation : confort et consommations.</dd></div>
+        <div><dt>Supervision</dt><dd>Interfaces d'exploitation lisibles, gestion des alarmes, accès à distance.</dd></div>
+        <div><dt>Alarmes à distance</dt><dd>Report et gestion des alarmes, notamment avec Alert Micromedia.</dd></div>
+        <div><dt>Courants faibles</dt><dd>Contrôle d'accès et vidéosurveillance, intégrés à la GTB.</dd></div>
+        <div><dt>Comptage</dt><dd>Suivi des consommations avec AREE (Inneasoft).</dd></div>
+      </dl>
+
+      <aside class="fiche rv" aria-label="Fiche technique">
+        <h3>Protocoles</h3>
+        <table>
+          <tr><td>BACnet/IP</td><td>IP · fibre</td></tr>
+          <tr><td>LonWorks</td><td>LON</td></tr>
+          <tr><td>Modbus · M-Bus</td><td>comptage, groupes</td></tr>
+          <tr><td>DALI</td><td>éclairage</td></tr>
+          <tr><td>C-Bus</td><td>automates</td></tr>
+          <tr><td>N2</td><td>Johnson Controls</td></tr>
+        </table>
+        <h3>Supervisions</h3>
+        <p>PcVue, Panorama, Metasys, Niagara, EC-Net</p>
+        <h3>Automates</h3>
+        <p>Distech Controls, Johnson Controls, Schneider Electric, Honeywell, Trane…</p>
+      </aside>
+    </div>
+
+    <div class="cle rv">
+      <div class="t"><h3>Lot CFA + lot GTB, un seul interlocuteur.</h3><p>De la fourniture et la pose jusqu'au raccordement, au paramétrage et à la mise en service.</p></div>
+      <div><h4>Équipements terminaux</h4><p>Modules d'éclairage et de stores, multicapteurs, télécommandes.</p></div>
+      <div><h4>Automates &amp; armoires</h4><p>Automates CVC dans les tableaux divisionnaires, armoires CVC et UTL : CTA, production…</p></div>
+      <div><h4>Infrastructure réseau</h4><p>Réseau IP entre équipements, switchs, fibre optique et coffrets.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RÉALISATIONS -->
+<section class="real" id="realisations">
+  <div class="wrap">
+    <p class="idx rv">04 — Réalisations</p>
+    <h2 class="rv">Des immeubles de bureaux occupés, rénovés étage par étage.</h2>
+    <p class="lead rv">Une sélection de chantiers en Île-de-France. Cliquez sur une ligne pour le détail.</p>
+
+    <div class="projets rv">
+      <details open>
+        <summary><span class="surf">137 000 m²</span><span class="nom">Bercy Lumière<span class="lieu">Paris 12e</span></span><span class="quoi">Migration N2 → BACnet/IP</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Le plus grand immeuble de bureaux privé de Paris. Remplacement des régulations de nombreux étages, sur plusieurs bâtiments : pompes à chaleur et ventilo-convecteurs. Les régulateurs Johnson Controls TC9100 (protocole N2) ont été migrés en BACnet/IP.</p>
+          <p>Gestion de l'éclairage et des multicapteurs pour la régulation sur présence et luminosité, remontée sur supervision Metasys, recloisonnements avec Space Dynamix.</p>
+          <div class="techno"><span>BACnet/IP</span><span>Metasys</span><span>Space Dynamix</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">45 200 m²</span><span class="nom">Arcs de Seine<span class="lieu">Boulogne-Billancourt · 4 bâtiments</span></span><span class="quoi">N2 → LonWorks, dont l'ex-siège Canal+</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Remplacement des régulations de nombreux étages, dont l'ancien immeuble Canal+ entièrement rénové. Les régulateurs Johnson Controls TC9100 (N2) ont été remplacés par des régulateurs LonWorks.</p>
+          <p>Éclairage et multicapteurs pour la régulation sur présence et luminosité, supervision Panorama, recloisonnements avec NLFacilities.</p>
+          <div class="techno"><span>LonWorks</span><span>Panorama</span><span>NLFacilities</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">32 000 m²</span><span class="nom">Le Balthazar<span class="lieu">Saint-Denis · siège d'Orange Business Services</span></span><span class="quoi">1 400 régulateurs remplacés</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Rénovation complète sur 32 000 m², dont 29 000 m² de bureaux : 1 400 régulateurs de climatisation remplacés par du Distech Controls, ainsi que toutes les régulations de production, de CTA, d'eau chaude et d'eau glacée.</p>
+          <p>Remplacement des automatismes des tableaux divisionnaires d'étage et de sous-sol pour la relance de l'éclairage. Travaux en horaires décalés et le week-end : les occupants n'ont pas perdu leur confort.</p>
+          <div class="techno"><span>Distech Controls</span><span>CTA</span><span>Site occupé</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">30 000 m²</span><span class="nom">Immeuble Maisons-Alfort<span class="lieu">Maisons-Alfort (94) · 9 étages</span></span><span class="quoi">1 200 régulateurs LON → BACnet/IP</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>9 étages de bureaux et 3 niveaux de sous-sol. 1 200 régulateurs LON remplacés par la gamme ECLYPSE BACnet/IP de Distech Controls pour les PAC, ventilo-convecteurs et boîtes à débit variable, avec recloisonnements Space Dynamix.</p>
+          <p>Une trentaine de régulations LON obsolètes (CTA, production) remplacées. Contrôleurs modulaires IP ECLYPSE, écrans tactiles HORYZON, réseau fibré OPTIGO, remontée sur serveur PcVue et postes d'exploitation.</p>
+          <div class="techno"><span>ECLYPSE BACnet/IP</span><span>PcVue</span><span>HORYZON</span><span>OPTIGO</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">26 500 m²</span><span class="nom">Portes de France<span class="lieu">Saint-Denis (93) · 2 bâtiments</span></span><span class="quoi">1 150 régulateurs LON → BACnet/IP</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Deux bâtiments séparés par l'autoroute. 1 150 régulateurs LON remplacés par la gamme ECLYPSE BACnet/IP pour la gestion des CMZ, ainsi que tous les modules d'éclairage et de stores.</p>
+          <p>Multicapteurs Bluetooth, remplacement des automates de CTA et des tableaux divisionnaires, switchs fibre dans les niveaux, remontée sur serveur EC-Net Distech Controls.</p>
+          <div class="techno"><span>ECLYPSE BACnet/IP</span><span>EC-Net</span><span>Multicapteurs Bluetooth</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">26 000 m²</span><span class="nom">Kosmo<span class="lieu">Neuilly-sur-Seine (92)</span></span><span class="quoi">Campus de bureaux conduit en BIM</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Transformation en campus de deux immeubles de bureaux pour Altarea Cogedim Entreprise, en processus BIM. Labels visés : HQE Rénovation Excellent, BREEAM Excellent, BBC-Effinergie Rénovation.</p>
+          <p>Avec Johnson Controls, mise en service de 1 100 contrôleurs de climatisation, 340 d'éclairage et 300 de stores Distech Controls sur LonWorks, recloisonnements sous NLFacilities.</p>
+          <div class="techno"><span>Distech Controls</span><span>LonWorks</span><span>BIM</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">22 500 m²</span><span class="nom">Immeuble View<span class="lieu">Paris · Porte des Lilas</span></span><span class="quoi">1 500 contrôleurs mis en service</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Co-promotion Crédit Agricole Immobilier et Nexity. Immeuble certifié HQE, BREEAM Excellent, Effinergie+, conforme au Plan Climat de Paris.</p>
+          <p>Mise en service de 900 contrôleurs de climatisation, 400 d'éclairage et 200 de stores Distech Controls sur LonWorks. Remontée sur concentrateurs d'étage et supervision Metasys UI, 500 compteurs Modbus intégrés.</p>
+          <div class="techno"><span>Distech Controls</span><span>LonWorks</span><span>Metasys UI</span><span>Modbus</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">18 000 m²</span><span class="nom">BETC — Magasins Généraux<span class="lieu">Pantin (93) · bâtiments A &amp; B</span></span><span class="quoi">Rénovation GTB multi-métier, site occupé</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Lots CFA et GTB. Reprise et extension de la supervision PcVue existante sur une architecture BACnet/IP en fibre reliant les deux bâtiments.</p>
+          <p>Contrôleurs ECLYPSE pilotant plafonds rayonnants, ventilo-convecteurs, éclairage DALI, stores, multicapteurs et télécommandes sans fil BLE. 430 compteurs remontés dans AREE.</p>
+          <div class="techno"><span>PcVue</span><span>BACnet/IP</span><span>ECLYPSE</span><span>DALI</span><span>AREE</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">16 000 m²</span><span class="nom">Ensemble CARAT 1<span class="lieu">Châtillon (92) · bâtiments A &amp; B</span></span><span class="quoi">Full BACnet/IP sur fibre redondante</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Lots CFA et GTB pour la rénovation complète de deux immeubles de bureaux occupés. Supervision PcVue, architecture full BACnet/IP sur fibre optique redondante.</p>
+          <p>Contrôleurs ECLYPSE sur les plateaux, intégration de l'éclairage, des multicapteurs, des TD, des UTL CVC et des VRV Daikin.</p>
+          <div class="techno"><span>PcVue</span><span>BACnet/IP</span><span>ECLYPSE</span><span>Daikin</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">15 800 m²</span><span class="nom">Tour de bureaux<span class="lieu">Puteaux (92) · 22 étages</span></span><span class="quoi">540 régulateurs LON → BACnet/IP</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>22 étages de bureaux et 3 de sous-sol. 540 régulateurs LON remplacés par la gamme ECLYPSE pour les ventilo-convecteurs, modules d'éclairage Stibil remplacés par des extensions Distech Controls, recloisonnements Space Dynamix.</p>
+          <p>Automates des CTA, armoires électriques, TD d'étage, TGBT et points plomberie remplacés. Switchs fibre dans les niveaux, remontée sur serveur PcVue.</p>
+          <div class="techno"><span>ECLYPSE BACnet/IP</span><span>PcVue</span><span>Space Dynamix</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">13 656 m²</span><span class="nom">Carré Saint-Germain<span class="lieu">Paris · bureaux de la Cour de cassation</span></span><span class="quoi">Remontée en supervision d'un parc hétérogène</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Ensemble AXA Real Estate. Des automates C-Bus et des ventilo-convecteurs Honeywell XL10 LON n'étaient pas supervisés. Installation de convertisseurs FT10a à la place des ZM obsolètes, en conservant les régulateurs XL10, et mise en place de la suite Newron pour le recloisonnement.</p>
+          <p>Production, tours de refroidissement et CPCU passés sur automates Johnson Controls, CTA migrées sur Distech ECBos. Le tout remonté sur serveur PcVue.</p>
+          <div class="techno"><span>PcVue</span><span>Newron</span><span>C-Bus</span><span>Distech ECBos</span></div>
+        </div></div>
+      </details>
+      <details>
+        <summary><span class="surf">8 200 m²</span><span class="nom">Le Prélude<span class="lieu">Boulogne-Billancourt (92)</span></span><span class="quoi">Automates Carrier obsolètes remplacés</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="corps"><div>
+          <p>Remplacement d'automates LonWorks Carrier obsolètes (éclairage, ventilo-convecteurs, stores). La supervision PcVue existante a été conservée et mise à jour. Travaux en horaires décalés pour ne pas gêner l'exploitation.</p>
+          <div class="techno"><span>LonWorks</span><span>PcVue</span><span>Horaires décalés</span></div>
+        </div></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTHODE -->
+<section id="methode">
+  <div class="wrap">
+    <p class="idx rv">05 — Méthode</p>
+    <h2 class="rv">On part toujours de ce qui est déjà en place.</h2>
+    <ol class="etapes rv">
+      <li><h3>Relever l'existant</h3><p>Équipements, protocoles, réseaux, supervisions, contraintes d'exploitation.</p></li>
+      <li><h3>Repérer les risques</h3><p>Matériel obsolète, dépendances techniques, points fragiles.</p></li>
+      <li><h3>Proposer un scénario</h3><p>Une solution calée sur vos priorités, votre budget et l'exploitation.</p></li>
+      <li><h3>Réaliser</h3><p>Remplacement, raccordement, paramétrage, supervision, mise en service.</p></li>
+      <li><h3>Suivre</h3><p>Support, maintenance, évolutions, formation des exploitants.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- BACS -->
+<section class="bacs" id="bacs">
+  <div class="wrap">
+    <div class="rv">
+      <p class="idx">06 — Décret BACS</p>
+      <h2>Votre bâtiment tertiaire doit être équipé d'une GTB.</h2>
+      <p class="lead" style="color:#C4D2E3">Le décret BACS impose un système d'automatisation et de contrôle dans les bâtiments tertiaires, selon la puissance de leurs installations de chauffage et de climatisation.</p>
+      <p style="margin-top:16px">Nous concevons, installons et mettons en service la GTB qui y répond : mesure et pilotage par zone, enregistrement des données, interopérabilité des équipements. En rénovation, nous réutilisons l'existant chaque fois que c'est possible.</p>
+      <a class="btn btn-p" href="#contact">Vérifier mon bâtiment <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+    <div class="frise rv" aria-label="Échéances du décret BACS">
+      <div><strong>2025</strong><span>Bâtiments existants de plus de 290&nbsp;kW</span><small>Échéance passée : à régulariser</small></div>
+      <div><strong>2030</strong><span>Bâtiments de 70 à 290&nbsp;kW</span><small>Échéance reportée</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ÉNERGIE & ADHÉSIONS -->
+<section id="societe">
+  <div class="wrap duo">
+    <div class="rv">
+      <p class="idx">07 — Énergie</p>
+      <h3 style="font-size:1.5rem">AREE, pour mesurer ce qui compte.</h3>
+      <p>Une démarche d'efficacité énergétique n'est rentable que si les points de mesure sont bien placés et mesurent les bons paramètres. Sur nos immeubles, nous déployons AREE d'Inneasoft, le logiciel de gestion énergétique le plus ouvert que nous connaissions. ATEMIA fait partie de son réseau d'intégrateurs officiels.</p>
+      <a class="lien" href="#contact">Recevoir la plaquette AREE Building →</a>
+    </div>
+    <div class="rv">
+      <p class="idx">08 — La société</p>
+      <h3 style="font-size:1.5rem">Indépendant, et engagé pour les protocoles ouverts.</h3>
+      <p>ATEMIA SAS ne dépend d'aucun constructeur. Notre métier repose sur une double compétence : le terrain (les équipements du bâtiment) et l'informatique industrielle (supervision, réseaux, protocoles).</p>
+      <ul class="adh">
+        <li><b>LonMark France</b>Promotion de la technologie LON.</li>
+        <li><b>BACnet France</b>Protocoles standardisés et interopérables.</li>
+        <li><b>SIGTB</b>Syndicat des intégrateurs GTB indépendants et multimarques.</li>
+      </ul>
+      <a class="lien" href="#contact">Recevoir la plaquette commerciale →</a>
+    </div>
+  </div>
+</section>
+
+<!-- RÉFÉRENCES -->
+<section class="refs">
+  <div class="wrap">
+    <p class="idx rv">09 — Références</p>
+    <h2 class="rv">Ils nous confient leurs bâtiments.</h2>
+    <div class="noms rv">
+      <span>Vinci</span><span>Bouygues</span><span>Eiffage</span><span>Spie</span><span>Dalkia</span><span>Cofely</span>
+      <span>Johnson Controls</span><span>Trane</span><span>Schneider Electric</span><span>Cegelec</span><span>Atalian</span><span>Derichebourg</span>
+      <span>Sodexo</span><span>Tishman Speyer</span><span>Lagardère</span><span>ABB</span><span>Auxigène</span><span>Yxime</span>
+    </div>
+    <p class="part rv"><b>Partenaires constructeurs et éditeurs :</b> Distech Controls, Loytec, Codra (Panorama), PcVue Solutions, Inneasoft, Johnson Controls, Schneider Electric, Trane.</p>
+  </div>
+</section>
+
+<!-- CARRIÈRES -->
+<section class="car" id="carrieres">
+  <div class="wrap">
+    <div class="rv">
+      <p class="idx">10 — Carrières</p>
+      <h2>Intégrateurs, automaticiens, techniciens : écrivez-nous.</h2>
+      <p class="lead">Nous lisons toutes les candidatures spontanées : intégrateurs GTB/GTC, techniciens de maintenance, automaticiens, électriciens courant faible. Votre CV est conservé et nous vous rappelons dès qu'un poste correspond.</p>
+      <div class="cta" style="margin-top:28px"><a class="btn btn-p" href="mailto:recrutement@atemia.com?subject=Candidature%20spontan%C3%A9e">Envoyer ma candidature <span class="fl" aria-hidden="true">→</span></a></div>
+    </div>
+    <ul class="rv">
+      <li><h3>Des chantiers d'envergure</h3><p>Bercy Lumière, Arcs de Seine, Kosmo, Maisons-Alfort : des ensembles de plusieurs dizaines de milliers de m².</p></li>
+      <li><h3>Toutes les marques du marché</h3><p>Distech, Johnson Controls, Schneider, PcVue, Niagara, BACnet, LonWorks.</p></li>
+      <li><h3>Une équipe à taille humaine</h3><p>De l'autonomie, un responsable proche, et une expertise terrain reconnue.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <p class="idx">11 — Contact</p>
+      <h2>Un projet GTB / GTC à étudier ?</h2>
+      <p class="lead">Audit, rénovation, supervision, mise en service, projet neuf ou contrat de maintenance : décrivez-nous votre bâtiment, un technicien vous rappelle.</p>
+      <dl class="coord">
+        <div><dt>TÉLÉPHONE</dt><dd><a href="tel:+33145630781">01 45 63 07 81</a></dd></div>
+        <div><dt>E-MAIL</dt><dd><a href="mailto:commercial@atemia.com">commercial@atemia.com</a></dd></div>
+        <div><dt>SIÈGE</dt><dd>66 avenue des Champs-Élysées<br>75008 Paris</dd></div>
+      </dl>
+    </div>
+
+    <!-- Formulaire : envoi par mailto en attendant de brancher Contact Form 7 / un service d'envoi -->
+    <form class="rv" id="form" novalidate>
+      <div><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+      <div><label for="f-soc">Société</label><input id="f-soc" name="societe" autocomplete="organization"></div>
+      <div><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="f-objet">Objet</label>
+        <select id="f-objet" name="objet">
+          <option>Rénovation GTB / GTC</option><option>Projet neuf</option><option>Audit</option>
+          <option>Contrat de maintenance</option><option>Conformité décret BACS</option><option>Autre demande</option>
+        </select></div>
+      <div class="full"><label for="f-msg">Votre bâtiment, votre besoin</label><textarea id="f-msg" name="message" placeholder="Surface, adresse, équipements en place, délai…" required></textarea></div>
+      <div class="full" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+        <button class="btn btn-p" type="submit">Envoyer la demande <span class="fl" aria-hidden="true">→</span></button>
+        <span class="note">Vos données servent uniquement à répondre à votre demande.</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/atemia-logo-blanc.png" alt="ATEMIA" width="520" height="196">
+      <p style="margin-top:18px;max-width:36ch">Intégrateur GTB / GTC indépendant. Automatisme, régulation et supervision du bâtiment depuis 2001.</p>
+    </div>
+    <div>
+      <h4>Le site</h4>
+      <ul><li><a href="#services">Services</a></li><li><a href="#domaines">Domaines techniques</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#bacs">Décret BACS</a></li><li><a href="#carrieres">Carrières</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul><li><a href="tel:+33145630781">01 45 63 07 81</a></li><li><a href="mailto:commercial@atemia.com">commercial@atemia.com</a></li><li>66 av. des Champs-Élysées, 75008 Paris</li><li><a href="https://www.linkedin.com/company/atemia-integration/" rel="noopener">LinkedIn</a></li></ul>
+    </div>
+    <div class="bas"><span>© ATEMIA SAS</span><span><a href="#">Mentions légales</a> · <a href="#">Confidentialité</a></span></div>
+  </div>
+</footer>
+
+<script>
+// Menu mobile
+const b=document.querySelector('.burger'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.textContent=o?'Fermer':'Menu'});
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('ouvert');b.setAttribute('aria-expanded',false);b.textContent='Menu'}));
+
+// Apparition au défilement
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('vu'));
+
+// Formulaire : ouvre la messagerie avec la demande pré-remplie
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target;
+  if(!f.reportValidity())return;
+  const v=k=>f.elements[k].value.trim();
+  const corps=`${v('message')}\n\n${v('nom')}${v('societe')?' — '+v('societe'):''}\n${v('email')}${v('tel')?'\n'+v('tel'):''}`;
+  location.href=`mailto:commercial@atemia.com?subject=${encodeURIComponent(v('objet')+' — '+(v('societe')||v('nom')))}&body=${encodeURIComponent(corps)}`;
+});
+</script>
+</body>
+</html>
